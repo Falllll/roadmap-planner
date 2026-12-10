@@ -1,0 +1,9 @@
+# user data (progress, notes, browser window profile, logs)
+data/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/

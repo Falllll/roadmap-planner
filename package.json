@@ -1,0 +1,9 @@
+{
+  "name": "roadmap-planner",
+  "private": true,
+  "type": "module",
+  "description": "Local-first learning roadmap & schedule planner",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

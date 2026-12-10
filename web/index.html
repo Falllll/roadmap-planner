@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap Planner</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='1.5' y='1.5' width='29' height='29' rx='7' fill='%23fdff00' stroke='%23000' stroke-width='3'/><path d='M16 6v20M9 11h7M16 18h7' stroke='%23000' stroke-width='3' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">RP</span>
+    <div>
+      <select id="rm-select" aria-label="Active roadmap"></select>
+      <p id="progress-text" class="muted small">Loading…</p>
+    </div>
+  </div>
+  <div class="progress" role="progressbar" aria-label="Roadmap progress"><div id="progress-bar"></div></div>
+  <nav class="tabs">
+    <button class="tab" data-action="view" data-view="roadmap">Roadmap</button>
+    <button class="tab" data-action="view" data-view="schedule">Schedule</button>
+    <button class="tab" data-action="view" data-view="manage">Roadmaps</button>
+  </nav>
+  <button class="btn primary" data-action="continue">Continue ▸</button>
+</header>
+
+<main>
+  <section id="view-roadmap" class="view"></section>
+  <section id="view-schedule" class="view"></section>
+  <section id="view-manage" class="view"></section>
+</main>
+
+<div id="scrim" class="scrim"></div>
+<aside id="drawer" class="drawer" aria-label="Details">
+  <button id="drawer-close" class="close" title="Close (Esc)">✕</button>
+  <div id="drawer-body"></div>
+</aside>
+<div id="toast" class="toast" role="status"></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

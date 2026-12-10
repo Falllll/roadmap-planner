@@ -1,0 +1,3118 @@
+{
+ "title": "AI Engineer",
+ "language": "ID",
+ "description": "Jalur AI Engineer dari fondasi backend sampai production: Python, matematika, ML, deep learning, LLM, RAG, agents, dan 6 proyek portofolio. Disusun dari nol; link mengarah ke video & dokumentasi gratis.",
+ "referenceUrl": "https://roadmap.sh/ai-engineer",
+ "sections": [
+  {
+   "title": "Fondasi Engineering",
+   "subtitle": "Review — sudah pernah kamu pakai, segarkan lagi",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "Git & GitHub",
+     "description": "Workflow harian: commit, branch, merge, PR.",
+     "sessions": 1,
+     "checklist": [
+      "commit, branch, merge",
+      "rebase vs merge",
+      "pull request & code review",
+      ".gitignore & resolve conflict"
+     ],
+     "resources": [
+      {
+       "title": "Git Tutorial for Beginners: Learn Git in 1 Hour",
+       "url": "https://www.youtube.com/watch?v=8JJ101D3knE",
+       "note": "EN · Programming with Mosh · 1:09:13"
+      },
+      {
+       "title": "Git & GitHub Crash Course for Beginners",
+       "url": "https://www.youtube.com/watch?v=mAFoROnOfHs",
+       "note": "EN · freeCodeCamp.org · 1:21:20"
+      },
+      {
+       "title": "Tutorial Git Dasar (Bahasa Indonesia)",
+       "url": "https://www.youtube.com/watch?v=fQbTeNX1mvM",
+       "note": "ID · Programmer Zaman Now · 2:35:51"
+      },
+      {
+       "title": "Pro Git Book (gratis)",
+       "url": "https://git-scm.com/book/en/v2",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Terminal & Linux",
+     "description": "Navigasi file, permission, proses, ssh — dipakai terus di server & Docker.",
+     "sessions": 1,
+     "checklist": [
+      "navigasi & file (ls, cd, cp, mv, rm)",
+      "permission & user",
+      "proses (ps, top, kill)",
+      "pipe, grep, bash script dasar"
+     ],
+     "resources": [
+      {
+       "title": "60 Linux Commands you NEED to know (in 10 minutes)",
+       "url": "https://www.youtube.com/watch?v=gd7BXuUQ91w",
+       "note": "EN · NetworkChuck · 10:50"
+      },
+      {
+       "title": "Learn Linux - The Full Course",
+       "url": "https://www.youtube.com/watch?v=v392lEyM29A",
+       "note": "EN · Boot dev · 2:33:31"
+      },
+      {
+       "title": "Terminal CLI Linux Ubuntu Buat Pemula",
+       "url": "https://www.youtube.com/watch?v=ClbWfffCYf4",
+       "note": "ID · Dea Afrizal · 15:04"
+      },
+      {
+       "title": "The Linux command line for beginners — Ubuntu",
+       "url": "https://ubuntu.com/tutorials/command-line-for-beginners",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Docker",
+     "description": "Image, container, volume, network, docker compose.",
+     "sessions": 1,
+     "checklist": [
+      "Dockerfile & image",
+      "container, volume, network",
+      "docker compose untuk app + DB",
+      "image kecil (multi-stage)"
+     ],
+     "resources": [
+      {
+       "title": "Docker Crash Course for Absolute Beginners",
+       "url": "https://www.youtube.com/watch?v=pg19Z8LL06w",
+       "note": "EN · TechWorld with Nana · 1:07:39"
+      },
+      {
+       "title": "Learn Docker in 7 Easy Steps",
+       "url": "https://www.youtube.com/watch?v=gAkwW2tuIqE",
+       "note": "EN · Fireship · 11:02"
+      },
+      {
+       "title": "Tutorial Docker Dasar (Bahasa Indonesia)",
+       "url": "https://www.youtube.com/watch?v=3_yxVjV88Zk",
+       "note": "ID · Programmer Zaman Now · 3:04:56"
+      },
+      {
+       "title": "Docker — Get started",
+       "url": "https://docs.docker.com/get-started/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Testing (pytest)",
+     "description": "Unit & integration test di Python.",
+     "sessions": 1,
+     "checklist": [
+      "test function & assert",
+      "fixture",
+      "parametrize",
+      "mock & test API"
+     ],
+     "resources": [
+      {
+       "title": "Please Learn How To Write Tests in Python • Pytest Tutorial",
+       "url": "https://www.youtube.com/watch?v=EgpLj86ZHFQ",
+       "note": "EN · Tech With Tim · 33:10"
+      },
+      {
+       "title": "Pytest Tutorial – How to Test Python Code",
+       "url": "https://www.youtube.com/watch?v=cHYq1MRoyI0",
+       "note": "EN · freeCodeCamp.org · 1:28:39"
+      },
+      {
+       "title": "Getting started with pytest",
+       "url": "https://www.youtube.com/watch?v=mzlH8lp4ISA",
+       "note": "EN · anthonywritescode · 13:19"
+      },
+      {
+       "title": "pytest — Get Started",
+       "url": "https://docs.pytest.org/en/stable/getting-started.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Logging & Debugging",
+     "description": "Berhenti debug pakai print().",
+     "sessions": 1,
+     "checklist": [
+      "modul logging & level",
+      "log ke file / format",
+      "debugger VS Code (breakpoint)"
+     ],
+     "resources": [
+      {
+       "title": "Python Logging Basics - Logging to Files, Setting Levels",
+       "url": "https://www.youtube.com/watch?v=-ARI4Cz-awo",
+       "note": "EN · Corey Schafer · 14:25"
+      },
+      {
+       "title": "Modern Python logging",
+       "url": "https://www.youtube.com/watch?v=9L77QExPmI0",
+       "note": "EN · mCoding · 21:32"
+      },
+      {
+       "title": "Stop Using print(): Learn the VSCode Debugger",
+       "url": "https://www.youtube.com/watch?v=XmpIBsnc3xU",
+       "note": "EN · ArjanCodes · 7:02"
+      },
+      {
+       "title": "Logging HOWTO — Python docs",
+       "url": "https://docs.python.org/3/howto/logging.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "CI/CD (GitHub Actions)",
+     "description": "Test & build otomatis tiap push.",
+     "sessions": 1,
+     "checklist": [
+      "workflow YAML",
+      "job, step, runner",
+      "jalankan pytest di CI",
+      "build & push Docker image"
+     ],
+     "resources": [
+      {
+       "title": "GitHub Actions Tutorial - Basic Concepts and CI/CD Pipeline",
+       "url": "https://www.youtube.com/watch?v=R8_veQiYBjI",
+       "note": "EN · TechWorld with Nana · 32:31"
+      },
+      {
+       "title": "How to use GitHub Actions | GitHub for Beginners",
+       "url": "https://www.youtube.com/watch?v=BQrohJ3PT7I",
+       "note": "EN · GitHub · 8:04"
+      },
+      {
+       "title": "Quickstart for GitHub Actions",
+       "url": "https://docs.github.com/en/actions/writing-workflows/quickstart",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Python untuk AI",
+   "subtitle": "Bahasa utama AI engineering",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "Python Dasar",
+     "description": "Tipe data, loop, function, list/dict comprehension.",
+     "sessions": 2,
+     "checklist": [
+      "tipe data & operator",
+      "if, for, while",
+      "function & argumen",
+      "list/dict/set & comprehension",
+      "file I/O"
+     ],
+     "resources": [
+      {
+       "title": "Learn Python - Full Course for Beginners",
+       "url": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+       "note": "EN · freeCodeCamp.org · 4:26:52"
+      },
+      {
+       "title": "Python Full Course for Beginners",
+       "url": "https://www.youtube.com/watch?v=K5KVEU3aaeQ",
+       "note": "EN · Programming with Mosh · 2:02:21"
+      },
+      {
+       "title": "Belajar Pemrograman Python Dasar untuk Pemula",
+       "url": "https://www.youtube.com/watch?v=fmZX-5r0t5E",
+       "note": "ID · Programmer Zaman Now · 5:11:21"
+      },
+      {
+       "title": "Belajar Dasar Pemrograman Menggunakan Python",
+       "url": "https://www.youtube.com/watch?v=poZtdyC24P4",
+       "note": "ID · Dea Afrizal · 1:07:55"
+      },
+      {
+       "title": "The Python Tutorial — Python docs",
+       "url": "https://docs.python.org/3/tutorial/index.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "OOP & Class",
+     "description": "Class, instance, inheritance, magic method.",
+     "sessions": 1,
+     "checklist": [
+      "class & instance",
+      "inheritance & composition",
+      "@property, classmethod, staticmethod",
+      "dunder method (__init__, __repr__)"
+     ],
+     "resources": [
+      {
+       "title": "Python OOP Tutorial 1: Classes and Instances",
+       "url": "https://www.youtube.com/watch?v=ZDa-Z5JzLYM",
+       "note": "EN · Corey Schafer · 15:24"
+      },
+      {
+       "title": "Python Object Oriented Programming (OOP) - For Beginners",
+       "url": "https://www.youtube.com/watch?v=JeznW_7DlB0",
+       "note": "EN · Tech With Tim · 53:06"
+      },
+      {
+       "title": "Belajar Python OOP (Object Oriented Programming)",
+       "url": "https://www.youtube.com/watch?v=OZei4JKgfFw",
+       "note": "ID · Programmer Zaman Now · 2:56:11"
+      },
+      {
+       "title": "Classes — Python docs",
+       "url": "https://docs.python.org/3/tutorial/classes.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Exceptions",
+     "description": "try/except/else/finally & custom exception.",
+     "sessions": 1,
+     "checklist": [
+      "try / except / else / finally",
+      "raise & custom exception",
+      "kapan menangkap vs meneruskan error"
+     ],
+     "resources": [
+      {
+       "title": "Using Try/Except Blocks for Error Handling",
+       "url": "https://www.youtube.com/watch?v=NIWwJbo-9_8",
+       "note": "EN · Corey Schafer · 10:34"
+      },
+      {
+       "title": "Learn Python EXCEPTION HANDLING in 5 minutes!",
+       "url": "https://www.youtube.com/watch?v=V_NXT2-QIlE",
+       "note": "EN · Bro Code · 5:49"
+      },
+      {
+       "title": "Errors and Exceptions — Python docs",
+       "url": "https://docs.python.org/3/tutorial/errors.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Type Hints & Dataclasses",
+     "description": "Wajib di codebase AI modern (Pydantic, FastAPI).",
+     "sessions": 1,
+     "checklist": [
+      "anotasi dasar & Optional/Union",
+      "generics (list[str], dict[str, int])",
+      "mypy / pyright",
+      "@dataclass"
+     ],
+     "resources": [
+      {
+       "title": "Python Typing - Type Hints & Annotations",
+       "url": "https://www.youtube.com/watch?v=QORvB-_mbZ0",
+       "note": "EN · Tech With Tim · 24:46"
+      },
+      {
+       "title": "Python dataclasses will save you HOURS",
+       "url": "https://www.youtube.com/watch?v=vBH6GRJ1REM",
+       "note": "EN · mCoding · 8:50"
+      },
+      {
+       "title": "This Is Why Python Data Classes Are Awesome",
+       "url": "https://www.youtube.com/watch?v=CvQ7e6yUtnw",
+       "note": "EN · ArjanCodes · 22:19"
+      },
+      {
+       "title": "Type hints cheat sheet — mypy",
+       "url": "https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html",
+       "note": ""
+      },
+      {
+       "title": "dataclasses — Python docs",
+       "url": "https://docs.python.org/3/library/dataclasses.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Iterator, Generator, Decorator, Context Manager",
+     "description": "Fitur Python yang sering muncul di library AI (streaming, retry, session).",
+     "sessions": 2,
+     "checklist": [
+      "iterator & generator (yield)",
+      "decorator",
+      "context manager (with)",
+      "functools (wraps, lru_cache)"
+     ],
+     "resources": [
+      {
+       "title": "Generators - How to use them and the benefits you receive",
+       "url": "https://www.youtube.com/watch?v=bD05uGo_sVI",
+       "note": "EN · Corey Schafer · 11:14"
+      },
+      {
+       "title": "Decorators - Dynamically Alter The Functionality Of Your Functions",
+       "url": "https://www.youtube.com/watch?v=FsAPt_9Bf3U",
+       "note": "EN · Corey Schafer · 30:28"
+      },
+      {
+       "title": "Python Decorators - Visually Explained",
+       "url": "https://www.youtube.com/watch?v=3tyaO-OE0K0",
+       "note": "EN · Visually Explained · 16:00"
+      },
+      {
+       "title": "Context Managers - Efficiently Managing Resources",
+       "url": "https://www.youtube.com/watch?v=-aKFBoZpiqA",
+       "note": "EN · Corey Schafer · 20:37"
+      },
+      {
+       "title": "Generators and yield — Real Python",
+       "url": "https://realpython.com/introduction-to-python-generators/",
+       "note": ""
+      },
+      {
+       "title": "Primer on Python Decorators — Real Python",
+       "url": "https://realpython.com/primer-on-python-decorators/",
+       "note": ""
+      },
+      {
+       "title": "Python's with Statement — Real Python",
+       "url": "https://realpython.com/python-with-statement/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Virtual Env & uv",
+     "description": "Kelola dependency per proyek.",
+     "sessions": 1,
+     "checklist": [
+      "venv",
+      "pip & requirements.txt",
+      "uv (pengganti pip yang jauh lebih cepat)",
+      "pyproject.toml"
+     ],
+     "resources": [
+      {
+       "title": "Python Virtual Environments - Full Tutorial for Beginners",
+       "url": "https://www.youtube.com/watch?v=Y21OR1OPC9A",
+       "note": "EN · Tech With Tim · 9:05"
+      },
+      {
+       "title": "UV - An Extremely Fast All-in-One Package Manager",
+       "url": "https://www.youtube.com/watch?v=AMdG7IjgSPM",
+       "note": "EN · Corey Schafer · 27:02"
+      },
+      {
+       "title": "uv — Getting started",
+       "url": "https://docs.astral.sh/uv/getting-started/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Async / Await",
+     "description": "Kunci untuk memanggil banyak API LLM sekaligus.",
+     "sessions": 2,
+     "checklist": [
+      "event loop",
+      "async def & await",
+      "asyncio.gather & task",
+      "async HTTP client (httpx)"
+     ],
+     "resources": [
+      {
+       "title": "Asyncio in Python - Full Tutorial",
+       "url": "https://www.youtube.com/watch?v=Qb9s3UiMSTA",
+       "note": "EN · Tech With Tim · 24:59"
+      },
+      {
+       "title": "AsyncIO - Complete Guide to Asynchronous Programming",
+       "url": "https://www.youtube.com/watch?v=oAkLSJNr5zY",
+       "note": "EN · Corey Schafer · 1:42:41"
+      },
+      {
+       "title": "Asyncio Finally Explained",
+       "url": "https://www.youtube.com/watch?v=RIVcqT2OGPA",
+       "note": "EN · ArjanCodes · 13:34"
+      },
+      {
+       "title": "Async IO in Python — Real Python",
+       "url": "https://realpython.com/async-io-python/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Threading & Multiprocessing",
+     "description": "Kapan pakai thread, process, atau async.",
+     "sessions": 1,
+     "checklist": [
+      "GIL",
+      "threading untuk I/O",
+      "multiprocessing untuk CPU",
+      "concurrent.futures"
+     ],
+     "resources": [
+      {
+       "title": "AsyncIO VS Threading VS Multiprocessing in Python",
+       "url": "https://www.youtube.com/watch?v=QlkXji08lno",
+       "note": "EN · Indently · 13:10"
+      },
+      {
+       "title": "threading vs multiprocessing in python",
+       "url": "https://www.youtube.com/watch?v=AZnGRKFUU0c",
+       "note": "EN · Dave's Space · 22:31"
+      },
+      {
+       "title": "Speed Up Your Python Program With Concurrency — Real Python",
+       "url": "https://realpython.com/python-concurrency/",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Backend untuk AI",
+   "subtitle": "Jalur lamamu — sekarang versi Python",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "HTTP, REST & JSON",
+     "description": "Dasar semua API, termasuk API LLM.",
+     "sessions": 1,
+     "checklist": [
+      "method & status code",
+      "header & body",
+      "desain REST",
+      "JSON"
+     ],
+     "resources": [
+      {
+       "title": "HTTP Crash Course & Exploration",
+       "url": "https://www.youtube.com/watch?v=iYM2zFP3Zn0",
+       "note": "EN · Traversy Media · 38:30"
+      },
+      {
+       "title": "What is a REST API?",
+       "url": "https://www.youtube.com/watch?v=lsMQRaeKNDk",
+       "note": "EN · IBM Technology · 9:12"
+      },
+      {
+       "title": "What Is REST API? Examples And How To Use It",
+       "url": "https://www.youtube.com/watch?v=-mN3VyJuCjM",
+       "note": "EN · ByteByteGo · 5:21"
+      },
+      {
+       "title": "REST API #1 Apa itu API?",
+       "url": "https://www.youtube.com/watch?v=vQJJ_K1JbEA",
+       "note": "ID · WPU · 16:21"
+      },
+      {
+       "title": "Overview of HTTP — MDN",
+       "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+       "note": ""
+      },
+      {
+       "title": "JSON — json.org",
+       "url": "https://www.json.org/json-en.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "SQL",
+     "description": "Query, join, index, transaksi.",
+     "sessions": 1,
+     "checklist": [
+      "SELECT, WHERE, ORDER BY",
+      "JOIN",
+      "GROUP BY & agregasi",
+      "index & transaksi"
+     ],
+     "resources": [
+      {
+       "title": "SQL Tutorial - Full Database Course for Beginners",
+       "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+       "note": "EN · freeCodeCamp.org · 4:20:39"
+      },
+      {
+       "title": "SQL Course for Beginners [Full Course]",
+       "url": "https://www.youtube.com/watch?v=7S_tz1z_5bA",
+       "note": "EN · Programming with Mosh · 3:10:19"
+      },
+      {
+       "title": "Tutorial MySQL Database (Bahasa Indonesia)",
+       "url": "https://www.youtube.com/watch?v=xYBclb-sYQ4",
+       "note": "ID · Programmer Zaman Now · 6:37:38"
+      },
+      {
+       "title": "SQLBolt — latihan SQL interaktif",
+       "url": "https://sqlbolt.com/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "FastAPI",
+     "description": "Framework standar untuk melayani model & LLM app.",
+     "sessions": 2,
+     "checklist": [
+      "routing & path/query param",
+      "request body (Pydantic)",
+      "dependency injection",
+      "async endpoint",
+      "struktur proyek"
+     ],
+     "resources": [
+      {
+       "title": "Python FastAPI Tutorial (Part 1): Getting Started",
+       "url": "https://www.youtube.com/watch?v=7AMjmCTumuo",
+       "note": "EN · Corey Schafer · 23:54"
+      },
+      {
+       "title": "FastAPI Course for Beginners",
+       "url": "https://www.youtube.com/watch?v=tLKKmouUams",
+       "note": "EN · freeCodeCamp.org · 1:04:33"
+      },
+      {
+       "title": "Learn Fast API With This ONE Project",
+       "url": "https://www.youtube.com/watch?v=SR5NYCdzKkc",
+       "note": "EN · Tech With Tim · 2:05:44"
+      },
+      {
+       "title": "Python FastAPI Tutorial: Build a REST API in 15 Minutes",
+       "url": "https://www.youtube.com/watch?v=iWS9ogMPOI0",
+       "note": "EN · pixegami · 15:16"
+      },
+      {
+       "title": "FastAPI — Tutorial / User Guide",
+       "url": "https://fastapi.tiangolo.com/tutorial/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Pydantic",
+     "description": "Validasi data — dipakai juga untuk structured output LLM.",
+     "sessions": 1,
+     "checklist": [
+      "BaseModel & field",
+      "validator",
+      "serialisasi (model_dump)",
+      "settings dari env"
+     ],
+     "resources": [
+      {
+       "title": "Pydantic Tutorial • Solving Python's Biggest Problem",
+       "url": "https://www.youtube.com/watch?v=XIdQ6gO3Anc",
+       "note": "EN · pixegami · 11:07"
+      },
+      {
+       "title": "Python Pydantic Tutorial: Complete Data Validation Course",
+       "url": "https://www.youtube.com/watch?v=M81pfi64eeM",
+       "note": "EN · Corey Schafer · 1:29:25"
+      },
+      {
+       "title": "Pydantic Crash Course - Build Reliable Python & AI Apps",
+       "url": "https://www.youtube.com/watch?v=PkQIREapb9o",
+       "note": "EN · Dave Ebbelaar · 1:22:22"
+      },
+      {
+       "title": "Models — Pydantic docs",
+       "url": "https://pydantic.dev/docs/validation/latest/concepts/models/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Authentication & Authorization",
+     "description": "JWT, OAuth2, API key.",
+     "sessions": 1,
+     "checklist": [
+      "session vs token",
+      "JWT",
+      "OAuth2 password flow di FastAPI",
+      "role / permission"
+     ],
+     "resources": [
+      {
+       "title": "JWT Explained In Under 10 Minutes",
+       "url": "https://www.youtube.com/watch?v=Y2H3DXDeS3Q",
+       "note": "EN · Ariel Weinberger · 9:18"
+      },
+      {
+       "title": "Session vs Token Authentication in 100 Seconds",
+       "url": "https://www.youtube.com/watch?v=UBUNrFtufWo",
+       "note": "EN · Fireship · 2:18"
+      },
+      {
+       "title": "FastAPI JWT Tutorial | How to Add User Authentication",
+       "url": "https://www.youtube.com/watch?v=0A_GCXBCNUQ",
+       "note": "EN · Eric Roby · 20:27"
+      },
+      {
+       "title": "Security — FastAPI",
+       "url": "https://fastapi.tiangolo.com/tutorial/security/",
+       "note": ""
+      },
+      {
+       "title": "JSON Web Token Introduction — jwt.io",
+       "url": "https://jwt.io/introduction",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "WebSockets & Server-Sent Events",
+     "description": "Cara jawaban LLM muncul kata per kata.",
+     "sessions": 1,
+     "checklist": [
+      "WebSocket",
+      "Server-Sent Events (SSE)",
+      "kapan pakai yang mana"
+     ],
+     "resources": [
+      {
+       "title": "WebSockets in 100 Seconds & Beyond with Socket.io",
+       "url": "https://www.youtube.com/watch?v=1BfCnjr_Vjg",
+       "note": "EN · Fireship · 8:31"
+      },
+      {
+       "title": "Server-Sent Events Crash Course",
+       "url": "https://www.youtube.com/watch?v=4HlNv1qpZFY",
+       "note": "EN · Hussein Nasser · 29:48"
+      },
+      {
+       "title": "Server-Sent Events vs. WebSockets",
+       "url": "https://www.youtube.com/watch?v=X_DdIXrmWOo",
+       "note": "EN · System Design School · 5:41"
+      },
+      {
+       "title": "WebSockets — FastAPI",
+       "url": "https://fastapi.tiangolo.com/advanced/websockets/",
+       "note": ""
+      },
+      {
+       "title": "Using server-sent events — MDN",
+       "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Background Jobs & Queue",
+     "description": "Celery + Redis untuk kerja panjang (embedding, ingest dokumen).",
+     "sessions": 1,
+     "checklist": [
+      "kenapa butuh queue",
+      "Celery worker & task",
+      "Redis/RabbitMQ sebagai broker",
+      "retry & monitoring"
+     ],
+     "resources": [
+      {
+       "title": "Getting Started With Celery: Asynchronous Tasks in Python",
+       "url": "https://www.youtube.com/watch?v=VRHVEporra0",
+       "note": "EN · Pretty Printed · 11:34"
+      },
+      {
+       "title": "Professional Task Queues in Python with Celery, RabbitMQ & Redis",
+       "url": "https://www.youtube.com/watch?v=0gtdUkEzzn4",
+       "note": "EN · NeuralNine · 26:48"
+      },
+      {
+       "title": "FastAPI Celery, Flower and Docker",
+       "url": "https://www.youtube.com/watch?v=mcX_4EvYka4",
+       "note": "EN · Very Academy · 29:33"
+      },
+      {
+       "title": "First Steps with Celery",
+       "url": "https://docs.celeryq.dev/en/stable/getting-started/first-steps-with-celery.html",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Matematika & Data",
+   "subtitle": "Model itu cuma angka — matematika menjelaskan apa yang dilakukan",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "Aljabar Linear",
+     "description": "Vektor & matriks — bahasa embedding dan neural network.",
+     "sessions": 2,
+     "checklist": [
+      "skalar, vektor, matriks",
+      "perkalian matriks",
+      "dot product & norm",
+      "cosine similarity",
+      "eigenvalue / eigenvector"
+     ],
+     "resources": [
+      {
+       "title": "Vectors | Chapter 1, Essence of linear algebra",
+       "url": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+       "note": "EN · 3Blue1Brown · 9:52"
+      },
+      {
+       "title": "Linear transformations and matrices | Chapter 3",
+       "url": "https://www.youtube.com/watch?v=kYB8IZa5AuE",
+       "note": "EN · 3Blue1Brown · 10:59"
+      },
+      {
+       "title": "Matrix multiplication as composition | Chapter 4",
+       "url": "https://www.youtube.com/watch?v=XkY2DOUCWMU",
+       "note": "EN · 3Blue1Brown · 10:04"
+      },
+      {
+       "title": "How Linear Algebra Powers Machine Learning",
+       "url": "https://www.youtube.com/watch?v=-KKxtHwxKhE",
+       "note": "EN · IBM Technology · 11:19"
+      },
+      {
+       "title": "3Blue1Brown — Linear Algebra series",
+       "url": "https://www.3blue1brown.com/topics/linear-algebra",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Kalkulus",
+     "description": "Turunan & gradient — cara model belajar.",
+     "sessions": 2,
+     "checklist": [
+      "turunan",
+      "turunan parsial",
+      "chain rule",
+      "gradient & gradient descent"
+     ],
+     "resources": [
+      {
+       "title": "The essence of calculus",
+       "url": "https://www.youtube.com/watch?v=WUvTyaaNkzM",
+       "note": "EN · 3Blue1Brown · 17:05"
+      },
+      {
+       "title": "The paradox of the derivative | Chapter 2",
+       "url": "https://www.youtube.com/watch?v=9vKqVkMQHKk",
+       "note": "EN · 3Blue1Brown · 16:50"
+      },
+      {
+       "title": "Gradient descent, how neural networks learn",
+       "url": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+       "note": "EN · 3Blue1Brown · 20:33"
+      },
+      {
+       "title": "Gradient Descent, Step-by-Step",
+       "url": "https://www.youtube.com/watch?v=sDv4f4s2SB8",
+       "note": "EN · StatQuest · 23:54"
+      },
+      {
+       "title": "3Blue1Brown — Calculus series",
+       "url": "https://www.3blue1brown.com/topics/calculus",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Probabilitas",
+     "description": "Dasar cara LLM memilih token berikutnya.",
+     "sessions": 1,
+     "checklist": [
+      "probabilitas & conditional",
+      "teorema Bayes",
+      "random variable & distribusi",
+      "expectation & variance"
+     ],
+     "resources": [
+      {
+       "title": "Bayes theorem, the geometry of changing beliefs",
+       "url": "https://www.youtube.com/watch?v=HZGCoVF3YvM",
+       "note": "EN · 3Blue1Brown · 15:11"
+      },
+      {
+       "title": "The Main Ideas behind Probability Distributions",
+       "url": "https://www.youtube.com/watch?v=oI3hZJqXJuc",
+       "note": "EN · StatQuest · 5:15"
+      },
+      {
+       "title": "Give Me 1 Hour, I'll Make Probability Click Forever",
+       "url": "https://www.youtube.com/watch?v=H6pWY2VQ9xI",
+       "note": "EN · Zachary Huang · 1:01:45"
+      },
+      {
+       "title": "Probability Must-Knows for Machine Learning",
+       "url": "https://www.youtube.com/watch?v=oyyFpAwyt6w",
+       "note": "EN · Kylie Ying · 41:08"
+      },
+      {
+       "title": "Seeing Theory — probabilitas visual",
+       "url": "https://seeing-theory.brown.edu/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Statistik",
+     "description": "Membaca data & hasil eksperimen dengan benar.",
+     "sessions": 2,
+     "checklist": [
+      "mean, median, standar deviasi",
+      "korelasi",
+      "sampling",
+      "hypothesis testing & p-value",
+      "confidence interval"
+     ],
+     "resources": [
+      {
+       "title": "Calculating the Mean, Variance and Standard Deviation",
+       "url": "https://www.youtube.com/watch?v=SzZ6GpcfoQY",
+       "note": "EN · StatQuest · 14:22"
+      },
+      {
+       "title": "Hypothesis Testing and The Null Hypothesis",
+       "url": "https://www.youtube.com/watch?v=0oc49DyA3hU",
+       "note": "EN · StatQuest · 14:41"
+      },
+      {
+       "title": "p-values: What they are and how to interpret them",
+       "url": "https://www.youtube.com/watch?v=vemZtEM63GY",
+       "note": "EN · StatQuest · 11:21"
+      },
+      {
+       "title": "All of Statistics in 1 Hour",
+       "url": "https://www.youtube.com/watch?v=_Pyi12dn4Kw",
+       "note": "EN · JensenMath · 1:03:24"
+      },
+      {
+       "title": "Think Stats (buku gratis, Python)",
+       "url": "https://allendowney.github.io/ThinkStats/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "NumPy",
+     "description": "Array & operasi matriks di Python.",
+     "sessions": 1,
+     "checklist": [
+      "ndarray & shape",
+      "indexing & slicing",
+      "broadcasting",
+      "operasi vektor/matriks"
+     ],
+     "resources": [
+      {
+       "title": "Python NumPy Tutorial for Beginners",
+       "url": "https://www.youtube.com/watch?v=QUT1VHiLmmI",
+       "note": "EN · freeCodeCamp.org · 58:10"
+      },
+      {
+       "title": "Learn NumPy in 1 hour!",
+       "url": "https://www.youtube.com/watch?v=VXU4LSAQDSc",
+       "note": "EN · Bro Code · 1:00:00"
+      },
+      {
+       "title": "NumPy: the absolute basics for beginners",
+       "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Pandas & Data Cleaning",
+     "description": "Membersihkan dan menyiapkan data.",
+     "sessions": 2,
+     "checklist": [
+      "DataFrame & Series",
+      "filter, groupby, merge",
+      "missing value & duplikat",
+      "baca CSV/Excel/SQL"
+     ],
+     "resources": [
+      {
+       "title": "Learn Pandas in 30 Minutes",
+       "url": "https://www.youtube.com/watch?v=EXIgjIBu4EU",
+       "note": "EN · Tech With Tim · 30:37"
+      },
+      {
+       "title": "Complete Python Pandas Data Science Tutorial",
+       "url": "https://www.youtube.com/watch?v=2uvysYbKdjM",
+       "note": "EN · Keith Galli · 1:34:11"
+      },
+      {
+       "title": "Data Cleaning in Pandas | Python Pandas Tutorials",
+       "url": "https://www.youtube.com/watch?v=bDhvCp3_lYw",
+       "note": "EN · Alex The Analyst · 38:37"
+      },
+      {
+       "title": "10 minutes to pandas",
+       "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Visualisasi Data",
+     "description": "Matplotlib & Seaborn untuk melihat pola data.",
+     "sessions": 1,
+     "checklist": [
+      "line, bar, scatter, histogram",
+      "subplot",
+      "seaborn untuk statistik"
+     ],
+     "resources": [
+      {
+       "title": "Learn Matplotlib in 1 hour!",
+       "url": "https://www.youtube.com/watch?v=c9vhHUGdav0",
+       "note": "EN · Bro Code · 1:00:00"
+      },
+      {
+       "title": "Seaborn Is The Easier Matplotlib",
+       "url": "https://www.youtube.com/watch?v=ooqXQ37XHMM",
+       "note": "EN · NeuralNine · 22:39"
+      },
+      {
+       "title": "An introduction to seaborn",
+       "url": "https://seaborn.pydata.org/tutorial/introduction.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Jupyter Notebook",
+     "description": "Tempat eksperimen data & model.",
+     "sessions": 1,
+     "checklist": [
+      "cell & kernel",
+      "Jupyter di VS Code",
+      "kapan pindah dari notebook ke script"
+     ],
+     "resources": [
+      {
+       "title": "Jupyter Notebook Tutorial: Introduction, Setup, and Walkthrough",
+       "url": "https://www.youtube.com/watch?v=HW29067qVWk",
+       "note": "EN · Corey Schafer · 30:21"
+      },
+      {
+       "title": "Getting Started with Jupyter Notebooks in VS Code",
+       "url": "https://www.youtube.com/watch?v=suAkMeWJ1yE",
+       "note": "EN · Visual Studio Code · 6:28"
+      },
+      {
+       "title": "Jupyter Notebooks in VS Code",
+       "url": "https://code.visualstudio.com/docs/datascience/jupyter-notebooks",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning",
+   "subtitle": "LLM itu machine learning — ini cara model belajar dan kenapa gagal",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "Dasar ML: Supervised vs Unsupervised",
+     "description": "Peta besar machine learning.",
+     "sessions": 2,
+     "checklist": [
+      "supervised learning",
+      "unsupervised learning",
+      "training / validation / test",
+      "alur kerja proyek ML"
+     ],
+     "resources": [
+      {
+       "title": "Machine Learning for Everybody – Full Course",
+       "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+       "note": "EN · freeCodeCamp.org · 3:53:53"
+      },
+      {
+       "title": "Supervised vs. Unsupervised Learning",
+       "url": "https://www.youtube.com/watch?v=W01tIRP_Rqs",
+       "note": "EN · IBM Technology · 7:08"
+      },
+      {
+       "title": "The Complete Machine Learning Roadmap",
+       "url": "https://www.youtube.com/watch?v=7IgVGSaQPaw",
+       "note": "EN · Programming with Mosh · 5:25"
+      },
+      {
+       "title": "STOP Belajar Ngawur! Ini Peta Jalan Machine Learning",
+       "url": "https://www.youtube.com/watch?v=aO20B5g42Vw",
+       "note": "ID · Kelas Terbuka · 16:22"
+      },
+      {
+       "title": "Machine Learning Crash Course — Google",
+       "url": "https://developers.google.com/machine-learning/crash-course",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Regression",
+     "description": "Linear & logistic regression.",
+     "sessions": 1,
+     "checklist": [
+      "linear regression",
+      "multiple regression",
+      "logistic regression",
+      "R² & residual"
+     ],
+     "resources": [
+      {
+       "title": "The Main Ideas of Fitting a Line to Data",
+       "url": "https://www.youtube.com/watch?v=PaFPbb66DxQ",
+       "note": "EN · StatQuest · 9:22"
+      },
+      {
+       "title": "Linear Regression, Clearly Explained!!!",
+       "url": "https://www.youtube.com/watch?v=7ArmBVF2dCs",
+       "note": "EN · StatQuest · 27:27"
+      },
+      {
+       "title": "StatQuest: Logistic Regression",
+       "url": "https://www.youtube.com/watch?v=yIYKR4sgzI8",
+       "note": "EN · StatQuest · 8:48"
+      },
+      {
+       "title": "Linear regression — Google ML Crash Course",
+       "url": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Classification",
+     "description": "Decision tree, random forest, KNN.",
+     "sessions": 1,
+     "checklist": [
+      "decision tree",
+      "random forest",
+      "k-nearest neighbors",
+      "multi-class"
+     ],
+     "resources": [
+      {
+       "title": "Decision and Classification Trees, Clearly Explained!!!",
+       "url": "https://www.youtube.com/watch?v=_L39rN6gz7Y",
+       "note": "EN · StatQuest · 18:08"
+      },
+      {
+       "title": "Random Forests Part 1 - Building, Using and Evaluating",
+       "url": "https://www.youtube.com/watch?v=J4Wdy0Wc_xQ",
+       "note": "EN · StatQuest · 9:54"
+      },
+      {
+       "title": "K-nearest neighbors, Clearly Explained",
+       "url": "https://www.youtube.com/watch?v=HVXime0nQeI",
+       "note": "EN · StatQuest · 5:30"
+      },
+      {
+       "title": "Classification — Google ML Crash Course",
+       "url": "https://developers.google.com/machine-learning/crash-course/classification",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Loss Function & Gradient Descent",
+     "description": "Cara model mengukur salah dan memperbaikinya.",
+     "sessions": 1,
+     "checklist": [
+      "MSE & cross-entropy",
+      "gradient descent",
+      "learning rate",
+      "batch vs stochastic"
+     ],
+     "resources": [
+      {
+       "title": "What is a Loss Function? Understanding How AI Models Learn",
+       "url": "https://www.youtube.com/watch?v=v_ueBW_5dLg",
+       "note": "EN · IBM Technology · 10:22"
+      },
+      {
+       "title": "Gradient Descent, Step-by-Step",
+       "url": "https://www.youtube.com/watch?v=sDv4f4s2SB8",
+       "note": "EN · StatQuest · 23:54"
+      },
+      {
+       "title": "Loss Functions - EXPLAINED!",
+       "url": "https://www.youtube.com/watch?v=QBbC3Cjsnjg",
+       "note": "EN · CodeEmporium · 8:30"
+      },
+      {
+       "title": "Gradient descent — Google ML Crash Course",
+       "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Overfitting & Bias-Variance",
+     "description": "Kenapa model jago di data latih tapi gagal di dunia nyata.",
+     "sessions": 1,
+     "checklist": [
+      "overfitting vs underfitting",
+      "bias-variance tradeoff",
+      "regularization",
+      "early stopping"
+     ],
+     "resources": [
+      {
+       "title": "Machine Learning Fundamentals: Bias and Variance",
+       "url": "https://www.youtube.com/watch?v=EuBBz3bI-aA",
+       "note": "EN · StatQuest · 6:36"
+      },
+      {
+       "title": "Bias-Variance Tradeoff: Data Science Basics",
+       "url": "https://www.youtube.com/watch?v=YIPsfEtJppE",
+       "note": "EN · ritvikmath · 12:25"
+      },
+      {
+       "title": "Datasets, generalization, and overfitting — Google",
+       "url": "https://developers.google.com/machine-learning/crash-course/overfitting",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Feature Engineering",
+     "description": "Mengubah data mentah jadi fitur yang berguna.",
+     "sessions": 1,
+     "checklist": [
+      "encoding kategori",
+      "scaling & normalisasi",
+      "fitur baru dari data lama",
+      "feature selection"
+     ],
+     "resources": [
+      {
+       "title": "Feature Engineering for AI: Transforming Raw Data",
+       "url": "https://www.youtube.com/watch?v=Bg3CjiJ67Cc",
+       "note": "EN · IBM Technology · 5:49"
+      },
+      {
+       "title": "Feature Engineering Techniques For Machine Learning in Python",
+       "url": "https://www.youtube.com/watch?v=GduT2ZCc26E",
+       "note": "EN · Greg Hogg · 47:58"
+      },
+      {
+       "title": "Learn Feature Engineering — Kaggle",
+       "url": "https://www.kaggle.com/learn/feature-engineering",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Training & Evaluasi Model",
+     "description": "Mengukur model dengan jujur.",
+     "sessions": 1,
+     "checklist": [
+      "train/test split & cross validation",
+      "confusion matrix",
+      "precision, recall, F1",
+      "ROC & AUC"
+     ],
+     "resources": [
+      {
+       "title": "Machine Learning Fundamentals: Cross Validation",
+       "url": "https://www.youtube.com/watch?v=fSytzGwwBVw",
+       "note": "EN · StatQuest · 6:05"
+      },
+      {
+       "title": "Machine Learning Fundamentals: The Confusion Matrix",
+       "url": "https://www.youtube.com/watch?v=Kdsp6soqA7o",
+       "note": "EN · StatQuest · 7:13"
+      },
+      {
+       "title": "ROC and AUC, Clearly Explained!",
+       "url": "https://www.youtube.com/watch?v=4jRBRDbJemM",
+       "note": "EN · StatQuest · 16:17"
+      },
+      {
+       "title": "Cross-validation — scikit-learn",
+       "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Praktik scikit-learn",
+     "description": "Semua teori di atas dalam kode.",
+     "sessions": 2,
+     "checklist": [
+      "pipeline",
+      "fit / predict",
+      "GridSearchCV",
+      "simpan model"
+     ],
+     "resources": [
+      {
+       "title": "Scikit-learn Crash Course - Machine Learning Library for Python",
+       "url": "https://www.youtube.com/watch?v=0B5eIE_1vpU",
+       "note": "EN · freeCodeCamp.org · 2:09:22"
+      },
+      {
+       "title": "Scikit-Learn Full Crash Course",
+       "url": "https://www.youtube.com/watch?v=SIEaLBXr0rk",
+       "note": "EN · NeuralNine · 1:33:56"
+      },
+      {
+       "title": "Python Machine Learning Tutorial (Data Science)",
+       "url": "https://www.youtube.com/watch?v=7eh4d6sabA0",
+       "note": "EN · Programming with Mosh · 49:43"
+      },
+      {
+       "title": "Getting Started — scikit-learn",
+       "url": "https://scikit-learn.org/stable/getting_started.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Clustering & PCA",
+     "description": "Unsupervised: mengelompokkan & meringkas data.",
+     "sessions": 1,
+     "checklist": [
+      "k-means",
+      "hierarchical / DBSCAN",
+      "PCA (reduksi dimensi)"
+     ],
+     "resources": [
+      {
+       "title": "StatQuest: K-means clustering",
+       "url": "https://www.youtube.com/watch?v=4b5d3muPQmA",
+       "note": "EN · StatQuest · 8:30"
+      },
+      {
+       "title": "StatQuest: PCA main ideas in only 5 minutes!!!",
+       "url": "https://www.youtube.com/watch?v=HMOI_lkzW08",
+       "note": "EN · StatQuest · 6:05"
+      },
+      {
+       "title": "Principal Component Analysis (PCA), Step-by-Step",
+       "url": "https://www.youtube.com/watch?v=FgakZw6K1QQ",
+       "note": "EN · StatQuest · 21:58"
+      },
+      {
+       "title": "Clustering — scikit-learn",
+       "url": "https://scikit-learn.org/stable/modules/clustering.html",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Deep Learning",
+   "subtitle": "Neural network — fondasi semua LLM",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "Neural Network",
+     "description": "Neuron, layer, aktivasi.",
+     "sessions": 1,
+     "checklist": [
+      "neuron & weight",
+      "layer & aktivasi (ReLU, sigmoid)",
+      "forward pass"
+     ],
+     "resources": [
+      {
+       "title": "But what is a neural network? | Deep learning chapter 1",
+       "url": "https://www.youtube.com/watch?v=aircAruvnKk",
+       "note": "EN · 3Blue1Brown · 18:40"
+      },
+      {
+       "title": "The Essential Main Ideas of Neural Networks",
+       "url": "https://www.youtube.com/watch?v=CqOfi41LfDw",
+       "note": "EN · StatQuest · 18:54"
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Backpropagation",
+     "description": "Cara gradient mengalir mundur. Ikuti micrograd Karpathy sampai bisa bikin sendiri.",
+     "sessions": 3,
+     "checklist": [
+      "intuisi backprop",
+      "chain rule di network",
+      "autograd dari nol (micrograd)"
+     ],
+     "resources": [
+      {
+       "title": "Backpropagation, intuitively | Deep Learning Chapter 3",
+       "url": "https://www.youtube.com/watch?v=Ilg3gGewQ5U",
+       "note": "EN · 3Blue1Brown · 12:47"
+      },
+      {
+       "title": "Backpropagation calculus | Deep Learning Chapter 4",
+       "url": "https://www.youtube.com/watch?v=tIeHLnjs5U8",
+       "note": "EN · 3Blue1Brown · 10:18"
+      },
+      {
+       "title": "Neural Networks Pt. 2: Backpropagation Main Ideas",
+       "url": "https://www.youtube.com/watch?v=IN2XmBhILt4",
+       "note": "EN · StatQuest · 17:34"
+      },
+      {
+       "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+       "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+       "note": "EN · Andrej Karpathy · 2:25:52"
+      },
+      {
+       "title": "karpathy/micrograd — GitHub",
+       "url": "https://github.com/karpathy/micrograd",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Optimizer & Loss",
+     "description": "SGD, Momentum, Adam; cross-entropy.",
+     "sessions": 1,
+     "checklist": [
+      "SGD & momentum",
+      "RMSprop & Adam",
+      "learning rate schedule",
+      "cross-entropy loss"
+     ],
+     "resources": [
+      {
+       "title": "Optimization for Deep Learning (Momentum, RMSprop, AdaGrad, Adam)",
+       "url": "https://www.youtube.com/watch?v=NE88eqLngkg",
+       "note": "EN · DeepBean · 15:52"
+      },
+      {
+       "title": "Who's Adam and What's He Optimizing?",
+       "url": "https://www.youtube.com/watch?v=MD2fYip6QsQ",
+       "note": "EN · Sourish Kundu · 23:20"
+      },
+      {
+       "title": "Neural Networks Part 6: Cross Entropy",
+       "url": "https://www.youtube.com/watch?v=6ArSys5qHAU",
+       "note": "EN · StatQuest · 9:31"
+      },
+      {
+       "title": "torch.optim — PyTorch docs",
+       "url": "https://docs.pytorch.org/docs/stable/optim.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "PyTorch",
+     "description": "Framework deep learning utama.",
+     "sessions": 3,
+     "checklist": [
+      "tensor",
+      "autograd",
+      "Dataset & DataLoader",
+      "training loop",
+      "simpan/muat model"
+     ],
+     "resources": [
+      {
+       "title": "PyTorch in 100 Seconds",
+       "url": "https://www.youtube.com/watch?v=ORMx45xqWkA",
+       "note": "EN · Fireship · 2:43"
+      },
+      {
+       "title": "PyTorch in 1 Hour",
+       "url": "https://www.youtube.com/watch?v=r1bquDz5GGA",
+       "note": "EN · Zachary Huang · 1:02:49"
+      },
+      {
+       "title": "PyTorch Crash Course: Deep Learning in Python",
+       "url": "https://www.youtube.com/watch?v=uq7sbUlIDR8",
+       "note": "EN · NeuralNine · 32:30"
+      },
+      {
+       "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+       "url": "https://www.youtube.com/watch?v=V_xro1bcAuA",
+       "note": "EN · freeCodeCamp.org · 25:37:26"
+      },
+      {
+       "title": "Learn the Basics — PyTorch Tutorials",
+       "url": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "CNN",
+     "description": "Convolution untuk gambar.",
+     "sessions": 1,
+     "checklist": [
+      "convolution & filter",
+      "pooling",
+      "arsitektur CNN"
+     ],
+     "resources": [
+      {
+       "title": "But what is a convolution?",
+       "url": "https://www.youtube.com/watch?v=KuXjwB4LzSA",
+       "note": "EN · 3Blue1Brown · 23:01"
+      },
+      {
+       "title": "What are Convolutional Neural Networks (CNNs)?",
+       "url": "https://www.youtube.com/watch?v=QzY57FaENXg",
+       "note": "EN · IBM Technology · 6:21"
+      },
+      {
+       "title": "Neural Networks Part 8: Image Classification with CNNs",
+       "url": "https://www.youtube.com/watch?v=HGwBXDKFk9I",
+       "note": "EN · StatQuest · 15:24"
+      },
+      {
+       "title": "CS231n — Convolutional Networks",
+       "url": "https://cs231n.github.io/convolutional-networks/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "RNN & LSTM",
+     "description": "Model sequence sebelum era transformer.",
+     "sessions": 1,
+     "checklist": [
+      "RNN",
+      "vanishing gradient",
+      "LSTM"
+     ],
+     "resources": [
+      {
+       "title": "Recurrent Neural Networks (RNNs), Clearly Explained!!!",
+       "url": "https://www.youtube.com/watch?v=AsNTP8Kwu80",
+       "note": "EN · StatQuest · 16:37"
+      },
+      {
+       "title": "Long Short-Term Memory (LSTM), Clearly Explained",
+       "url": "https://www.youtube.com/watch?v=YCzL96nL7j0",
+       "note": "EN · StatQuest · 20:45"
+      },
+      {
+       "title": "Understanding LSTM Networks — colah's blog",
+       "url": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "GPU & CUDA Setup",
+     "description": "Pasang PyTorch + CUDA di RTX 4060 laptopmu.",
+     "sessions": 1,
+     "checklist": [
+      "kenapa GPU",
+      "CUDA & driver",
+      "install PyTorch versi CUDA",
+      "cek torch.cuda.is_available()"
+     ],
+     "resources": [
+      {
+       "title": "Nvidia CUDA in 100 Seconds",
+       "url": "https://www.youtube.com/watch?v=pPStdjuYzSI",
+       "note": "EN · Fireship · 3:13"
+      },
+      {
+       "title": "CUDA Explained - Why Deep Learning uses GPUs",
+       "url": "https://www.youtube.com/watch?v=6stDhEA0wFQ",
+       "note": "EN · deeplizard · 13:33"
+      },
+      {
+       "title": "PyTorch & CUDA Setup - Windows 10",
+       "url": "https://www.youtube.com/watch?v=GMSjDTU8Zlc",
+       "note": "EN · CloudCasts · 6:36"
+      },
+      {
+       "title": "Get Started Locally — PyTorch",
+       "url": "https://pytorch.org/get-started/locally/",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cara Kerja LLM",
+   "subtitle": "NLP & Transformer — jangan bangun di atas yang tidak kamu pahami",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "Gambaran Besar LLM",
+     "description": "Dari pretraining sampai chat assistant.",
+     "sessions": 2,
+     "checklist": [
+      "pretraining",
+      "fine-tuning & RLHF",
+      "kemampuan & keterbatasan LLM"
+     ],
+     "resources": [
+      {
+       "title": "Large Language Models explained briefly",
+       "url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+       "note": "EN · 3Blue1Brown · 7:58"
+      },
+      {
+       "title": "[1hr Talk] Intro to Large Language Models",
+       "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+       "note": "EN · Andrej Karpathy · 59:48"
+      },
+      {
+       "title": "How Large Language Models Work",
+       "url": "https://www.youtube.com/watch?v=5sLYAQS9sWQ",
+       "note": "EN · IBM Technology · 5:34"
+      },
+      {
+       "title": "Deep Dive into LLMs like ChatGPT",
+       "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+       "note": "EN · Andrej Karpathy · 3:31:24"
+      },
+      {
+       "title": "Hugging Face LLM Course — Introduction",
+       "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "NLP & Tokenization",
+     "description": "Teks → token → angka.",
+     "sessions": 2,
+     "checklist": [
+      "dasar NLP",
+      "token & tokenizer",
+      "BPE",
+      "kenapa jumlah token = biaya"
+     ],
+     "resources": [
+      {
+       "title": "What is NLP (Natural Language Processing)?",
+       "url": "https://www.youtube.com/watch?v=fLvJ8VdHLA0",
+       "note": "EN · IBM Technology · 9:38"
+      },
+      {
+       "title": "Let's build the GPT Tokenizer",
+       "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
+       "note": "EN · Andrej Karpathy · 2:13:35"
+      },
+      {
+       "title": "Tokenizers — Hugging Face LLM Course",
+       "url": "https://huggingface.co/learn/llm-course/chapter2/4",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Embeddings & Word2Vec",
+     "description": "Makna kata sebagai vektor — dasar RAG.",
+     "sessions": 1,
+     "checklist": [
+      "word embedding",
+      "Word2Vec",
+      "kemiripan vektor"
+     ],
+     "resources": [
+      {
+       "title": "Word Embedding and Word2Vec, Clearly Explained!!!",
+       "url": "https://www.youtube.com/watch?v=viZrOnJclY0",
+       "note": "EN · StatQuest · 16:12"
+      },
+      {
+       "title": "What are Word Embeddings?",
+       "url": "https://www.youtube.com/watch?v=wgfSDrqYMJ4",
+       "note": "EN · IBM Technology · 8:38"
+      },
+      {
+       "title": "The Illustrated Word2vec — Jay Alammar",
+       "url": "https://jalammar.github.io/illustrated-word2vec/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Attention",
+     "description": "Mekanisme inti transformer.",
+     "sessions": 1,
+     "checklist": [
+      "query, key, value",
+      "self-attention",
+      "multi-head attention"
+     ],
+     "resources": [
+      {
+       "title": "Attention in transformers, step-by-step",
+       "url": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+       "note": "EN · 3Blue1Brown · 26:10"
+      },
+      {
+       "title": "Attention for Neural Networks, Clearly Explained!!!",
+       "url": "https://www.youtube.com/watch?v=PSs6nxngL6k",
+       "note": "EN · StatQuest · 15:51"
+      },
+      {
+       "title": "The Illustrated Transformer — Jay Alammar",
+       "url": "https://jalammar.github.io/illustrated-transformer/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Transformer, BERT & GPT",
+     "description": "Encoder, decoder, dan kenapa decoder menang.",
+     "sessions": 3,
+     "checklist": [
+      "arsitektur transformer",
+      "encoder vs decoder",
+      "BERT vs GPT",
+      "bangun GPT kecil dari nol"
+     ],
+     "resources": [
+      {
+       "title": "Transformers, the tech behind LLMs",
+       "url": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+       "note": "EN · 3Blue1Brown · 27:14"
+      },
+      {
+       "title": "Transformer Neural Networks, ChatGPT's foundation",
+       "url": "https://www.youtube.com/watch?v=zxQyTK8quyY",
+       "note": "EN · StatQuest · 36:15"
+      },
+      {
+       "title": "BERT Neural Network - EXPLAINED!",
+       "url": "https://www.youtube.com/watch?v=xI0HHN5XKDo",
+       "note": "EN · CodeEmporium · 11:37"
+      },
+      {
+       "title": "Let's build GPT: from scratch, in code, spelled out",
+       "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+       "note": "EN · Andrej Karpathy · 1:56:20"
+      },
+      {
+       "title": "How do Transformers work? — Hugging Face",
+       "url": "https://huggingface.co/learn/llm-course/chapter1/4",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Context Window, Temperature & Sampling",
+     "description": "Kenapa jawaban LLM bisa beda-beda.",
+     "sessions": 1,
+     "checklist": [
+      "context window",
+      "temperature",
+      "top-k & top-p",
+      "inference: prefill vs decode"
+     ],
+     "resources": [
+      {
+       "title": "LLM Prompt Engineering with Random Sampling: Temperature, Top-k, Top-p",
+       "url": "https://www.youtube.com/watch?v=-BBulGM6xF0",
+       "note": "EN · DataMListic · 8:11"
+      },
+      {
+       "title": "The Secret Controls for your LLM: Temperature, Top-K, Top-P",
+       "url": "https://www.youtube.com/watch?v=MkaazQttbpc",
+       "note": "EN · Gary Explains · 14:52"
+      },
+      {
+       "title": "What Is LLM Inference? How AI Models Generate Responses",
+       "url": "https://www.youtube.com/watch?v=615-yWyS1n0",
+       "note": "EN · IBM Technology · 7:46"
+      },
+      {
+       "title": "How to generate text — Hugging Face blog",
+       "url": "https://huggingface.co/blog/how-to-generate",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "LLM Engineering",
+   "subtitle": "Setiap produk AI hanyalah kode yang memanggil model",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "LLM API (Claude, OpenAI)",
+     "description": "Memanggil model dari kode.",
+     "sessions": 1,
+     "checklist": [
+      "API key & SDK",
+      "messages & system prompt",
+      "token & biaya",
+      "error, retry, rate limit"
+     ],
+     "resources": [
+      {
+       "title": "The OpenAI (Python) API | Introduction & Example Code",
+       "url": "https://www.youtube.com/watch?v=czvVibB2lRA",
+       "note": "EN · Shaw Talebi · 23:46"
+      },
+      {
+       "title": "Claude API Crash Course #1 - Intro & Setup",
+       "url": "https://www.youtube.com/watch?v=H7LZb20-fUY",
+       "note": "EN · Net Ninja · 9:11"
+      },
+      {
+       "title": "How To Build an API with Python (LLM Integration, FastAPI, Ollama & More)",
+       "url": "https://www.youtube.com/watch?v=cy6EAp4iNN4",
+       "note": "EN · Tech With Tim · 21:17"
+      },
+      {
+       "title": "API overview — Claude Platform Docs",
+       "url": "https://platform.claude.com/docs/en/api/overview",
+       "note": ""
+      },
+      {
+       "title": "Developer quickstart — OpenAI API",
+       "url": "https://developers.openai.com/api/docs/quickstart",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Prompt Engineering",
+     "description": "Menulis instruksi yang konsisten hasilnya.",
+     "sessions": 1,
+     "checklist": [
+      "instruksi jelas & contoh (few-shot)",
+      "role & system prompt",
+      "chain-of-thought",
+      "XML tag / format output"
+     ],
+     "resources": [
+      {
+       "title": "Prompt Engineering Tutorial – Master ChatGPT and LLM Responses",
+       "url": "https://www.youtube.com/watch?v=_ZvnD73m40o",
+       "note": "EN · freeCodeCamp.org · 41:36"
+      },
+      {
+       "title": "Prompt Engineering Full Course",
+       "url": "https://www.youtube.com/watch?v=2BpCk4d2Cc0",
+       "note": "EN · Tech With Tim · 37:44"
+      },
+      {
+       "title": "Prompt Engineering Guide",
+       "url": "https://www.promptingguide.ai/",
+       "note": ""
+      },
+      {
+       "title": "Prompt engineering overview — Claude Docs",
+       "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Context Engineering",
+     "description": "Mengatur apa saja yang masuk ke context window.",
+     "sessions": 1,
+     "checklist": [
+      "context vs prompt",
+      "memilih & meringkas konteks",
+      "context rot / kegagalan konteks"
+     ],
+     "resources": [
+      {
+       "title": "Context Engineering vs. Prompt Engineering",
+       "url": "https://www.youtube.com/watch?v=vD0E3EUb8-8",
+       "note": "EN · IBM Technology · 7:52"
+      },
+      {
+       "title": "What Is Context Engineering? Why It Matters for AI Agents",
+       "url": "https://www.youtube.com/watch?v=Qx0fCqpkBus",
+       "note": "EN · IBM Technology · 9:57"
+      },
+      {
+       "title": "Context Engineering for Agents",
+       "url": "https://www.youtube.com/watch?v=4GiqzUHD5AA",
+       "note": "EN · LangChain · 22:06"
+      },
+      {
+       "title": "Effective context engineering for AI agents — Anthropic",
+       "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Structured Output",
+     "description": "Paksa LLM menjawab dalam JSON yang valid.",
+     "sessions": 1,
+     "checklist": [
+      "JSON mode / schema",
+      "Pydantic + Instructor",
+      "validasi & retry"
+     ],
+     "resources": [
+      {
+       "title": "OpenAI Structured Output - All You Need to Know",
+       "url": "https://www.youtube.com/watch?v=fuMKrKlaku4",
+       "note": "EN · Dave Ebbelaar · 24:46"
+      },
+      {
+       "title": "Instructor and Pydantic - Structured LLM outputs",
+       "url": "https://www.youtube.com/watch?v=3xUW1Do9zOs",
+       "note": "EN · BugBytes · 16:30"
+      },
+      {
+       "title": "Mengenal LLM Structured Prompting dengan Instructor & Pydantic",
+       "url": "https://www.youtube.com/watch?v=usX8SBKC5sg",
+       "note": "ID · Indonesia Belajar · 1:20:33"
+      },
+      {
+       "title": "Instructor — structured outputs in Python",
+       "url": "https://python.useinstructor.com/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Function / Tool Calling",
+     "description": "LLM memanggil fungsi kodemu.",
+     "sessions": 1,
+     "checklist": [
+      "definisi tool (JSON schema)",
+      "loop tool call → hasil → jawaban",
+      "parallel tool call"
+     ],
+     "resources": [
+      {
+       "title": "What is Tool Calling? Connecting LLMs to Your Data",
+       "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k",
+       "note": "EN · IBM Technology · 4:57"
+      },
+      {
+       "title": "OpenAI Function Calling - Full Beginner Tutorial",
+       "url": "https://www.youtube.com/watch?v=aqdWSYWC_LI",
+       "note": "EN · Dave Ebbelaar · 28:24"
+      },
+      {
+       "title": "LLM Function Calling - AI Tools Deep Dive",
+       "url": "https://www.youtube.com/watch?v=gMeTK6zzaO4",
+       "note": "EN · Adam Lucek · 31:14"
+      },
+      {
+       "title": "Tool use with Claude — Claude Docs",
+       "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Streaming Response",
+     "description": "Kirim jawaban LLM kata per kata ke frontend.",
+     "sessions": 1,
+     "checklist": [
+      "stream dari SDK",
+      "StreamingResponse di FastAPI",
+      "SSE ke frontend"
+     ],
+     "resources": [
+      {
+       "title": "Streaming LLM Responses with FastAPI",
+       "url": "https://www.youtube.com/watch?v=xTTtqwGWemw",
+       "note": "EN · Irtiza Hafiz · 10:38"
+      },
+      {
+       "title": "Streaming OpenAI Responses | ReactJS + FastAPI",
+       "url": "https://www.youtube.com/watch?v=i7GlWbAFDtY",
+       "note": "EN · Irtiza Hafiz · 10:12"
+      },
+      {
+       "title": "Custom Response (StreamingResponse) — FastAPI",
+       "url": "https://fastapi.tiangolo.com/advanced/custom-response/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Model Lokal & Pemilihan Model",
+     "description": "Ollama di laptopmu — gratis untuk latihan & proyek.",
+     "sessions": 1,
+     "checklist": [
+      "Ollama & model open-source",
+      "kuantisasi (4-bit, 8-bit)",
+      "memilih model: ukuran, biaya, latensi",
+      "benchmark"
+     ],
+     "resources": [
+      {
+       "title": "Learn Ollama in 15 Minutes - Run LLM Models Locally",
+       "url": "https://www.youtube.com/watch?v=UtSSMs6ObqY",
+       "note": "EN · Tech With Tim · 14:02"
+      },
+      {
+       "title": "What is Ollama? Running Local LLMs Made Simple",
+       "url": "https://www.youtube.com/watch?v=5RIOQuHOihY",
+       "note": "EN · IBM Technology · 7:14"
+      },
+      {
+       "title": "Ollama Course – Build AI Apps Locally",
+       "url": "https://www.youtube.com/watch?v=GWB9ApTPTv4",
+       "note": "EN · freeCodeCamp.org · 2:57:24"
+      },
+      {
+       "title": "How to Choose Large Language Models: A Developer's Guide",
+       "url": "https://www.youtube.com/watch?v=pYax2rupKEY",
+       "note": "EN · IBM Technology · 6:57"
+      },
+      {
+       "title": "ollama/ollama — GitHub",
+       "url": "https://github.com/ollama/ollama",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Fine-tuning (LoRA / QLoRA)",
+     "description": "Menyesuaikan model ke domainmu.",
+     "sessions": 2,
+     "checklist": [
+      "kapan fine-tune vs RAG vs prompt",
+      "LoRA & QLoRA",
+      "PEFT",
+      "Unsloth (hemat VRAM)"
+     ],
+     "resources": [
+      {
+       "title": "What is Low-Rank Adaptation (LoRA) | explained by the inventor",
+       "url": "https://www.youtube.com/watch?v=DhRoTONcyZE",
+       "note": "EN · Edward Hu · 7:29"
+      },
+      {
+       "title": "LoRA & QLoRA Fine-tuning Explained In-Depth",
+       "url": "https://www.youtube.com/watch?v=t1caDsMzWBk",
+       "note": "EN · Mark Hennings · 14:39"
+      },
+      {
+       "title": "Fine-tuning LLMs with PEFT and LoRA",
+       "url": "https://www.youtube.com/watch?v=Us5ZFp16PaU",
+       "note": "EN · Sam Witteveen · 15:35"
+      },
+      {
+       "title": "How to Fine-Tune an AI Model Locally with Unsloth",
+       "url": "https://www.youtube.com/watch?v=Yr0G1QbAsEE",
+       "note": "EN · Gary Explains · 17:39"
+      },
+      {
+       "title": "PEFT — Hugging Face docs",
+       "url": "https://huggingface.co/docs/peft/index",
+       "note": ""
+      },
+      {
+       "title": "Unsloth Docs",
+       "url": "https://unsloth.ai/docs",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "project",
+     "title": "LoRA Fine-Tuning Pipeline",
+     "description": "Fine-tune model kecil ke domain tertentu, lalu buktikan lebih baik dari model dasarnya.\n\nStack (asli): Python · PyTorch · Hugging Face · PEFT · bitsandbytes · Weights & Biases\nVersi gratis: Model 1–3B (Qwen/Llama kecil) di RTX 4060 8GB pakai Unsloth/QLoRA; kalau VRAM kurang, pakai Google Colab gratis. W&B punya tier gratis.",
+     "sessions": 5,
+     "checklist": [
+      "Bangun dataset instruksi yang bersih untuk domain target",
+      "Load base model dalam 4-bit dengan bitsandbytes",
+      "Pasang adapter LoRA dengan PEFT, atur rank & alpha",
+      "Training sambil memantau loss & metrik eval di W&B",
+      "Merge adapter lalu benchmark melawan base model"
+     ],
+     "resources": [
+      {
+       "title": "Fine-Tuning Local Models with LoRA in Python (Theory & Code)",
+       "url": "https://www.youtube.com/watch?v=XDOSVh9jJiA",
+       "note": "EN · NeuralNine · 57:36"
+      },
+      {
+       "title": "Fine-tuning LLMs with PEFT and LoRA",
+       "url": "https://www.youtube.com/watch?v=Us5ZFp16PaU",
+       "note": "EN · Sam Witteveen · 15:35"
+      },
+      {
+       "title": "How to Fine-Tune an AI Model Locally with Unsloth",
+       "url": "https://www.youtube.com/watch?v=Yr0G1QbAsEE",
+       "note": "EN · Gary Explains · 17:39"
+      },
+      {
+       "title": "Unsloth Docs",
+       "url": "https://unsloth.ai/docs",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "RAG & Knowledge Systems",
+   "subtitle": "Model tidak tahu datamu — RAG memberinya fakta yang benar",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "Dasar RAG",
+     "description": "Retrieve → augment → generate.",
+     "sessions": 2,
+     "checklist": [
+      "alur RAG",
+      "RAG vs fine-tuning",
+      "RAG dari nol tanpa framework"
+     ],
+     "resources": [
+      {
+       "title": "What is Retrieval-Augmented Generation (RAG)?",
+       "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+       "note": "EN · IBM Technology · 6:36"
+      },
+      {
+       "title": "How to Build RAG From Scratch in 50 Lines of Python",
+       "url": "https://www.youtube.com/watch?v=f9uAG3AQGWM",
+       "note": "EN · Tech With Tim · 26:34"
+      },
+      {
+       "title": "Learn RAG From Scratch – Python AI Tutorial",
+       "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+       "note": "EN · freeCodeCamp.org · 2:33:11"
+      },
+      {
+       "title": "RAG — LangChain docs",
+       "url": "https://docs.langchain.com/oss/python/langchain/rag",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Embedding Model & Vector Database",
+     "description": "Menyimpan & mencari vektor.",
+     "sessions": 2,
+     "checklist": [
+      "memilih embedding model (MTEB)",
+      "vector DB: pgvector, Qdrant",
+      "index (HNSW)",
+      "similarity search"
+     ],
+     "resources": [
+      {
+       "title": "What is a Vector Database? Powering Semantic Search & AI",
+       "url": "https://www.youtube.com/watch?v=gl1r1XV0SLw",
+       "note": "EN · IBM Technology · 9:49"
+      },
+      {
+       "title": "Vector databases are so hot right now. WTF are they?",
+       "url": "https://www.youtube.com/watch?v=klTvEwg3oJ4",
+       "note": "EN · Fireship · 3:22"
+      },
+      {
+       "title": "How to choose an embedding model",
+       "url": "https://www.youtube.com/watch?v=djp4205tHGU",
+       "note": "EN · Weaviate · 4:04"
+      },
+      {
+       "title": "PostgreSQL as VectorDB - Beginner Tutorial",
+       "url": "https://www.youtube.com/watch?v=Ff3tJ4pJEa4",
+       "note": "EN · Dave Ebbelaar · 14:25"
+      },
+      {
+       "title": "pgvector — GitHub",
+       "url": "https://github.com/pgvector/pgvector",
+       "note": ""
+      },
+      {
+       "title": "MTEB Leaderboard (perbandingan embedding model)",
+       "url": "https://huggingface.co/spaces/mteb/leaderboard",
+       "note": ""
+      },
+      {
+       "title": "Qdrant Documentation",
+       "url": "https://qdrant.tech/documentation/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Document Processing & Chunking",
+     "description": "Memecah dokumen supaya mudah dicari.",
+     "sessions": 1,
+     "checklist": [
+      "parsing PDF/HTML",
+      "fixed vs recursive vs semantic chunking",
+      "ukuran & overlap chunk"
+     ],
+     "resources": [
+      {
+       "title": "The 5 Levels Of Text Splitting For Retrieval",
+       "url": "https://www.youtube.com/watch?v=8OJC21T2SL4",
+       "note": "EN · Greg Kamradt · 1:09:00"
+      },
+      {
+       "title": "Chunking Strategies Explained",
+       "url": "https://www.youtube.com/watch?v=ZTOtxiWb2bE",
+       "note": "EN · Redis · 8:25"
+      },
+      {
+       "title": "Chunking Strategies for LLM Applications — Pinecone",
+       "url": "https://www.pinecone.io/learn/chunking-strategies/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Semantic & Hybrid Search",
+     "description": "Gabungkan BM25 (kata kunci) dan vektor.",
+     "sessions": 1,
+     "checklist": [
+      "semantic search",
+      "BM25",
+      "hybrid search",
+      "reciprocal rank fusion"
+     ],
+     "resources": [
+      {
+       "title": "Top 3 RAG Retrieval Strategies: Sparse, Dense, & Hybrid",
+       "url": "https://www.youtube.com/watch?v=r0Dciuq0knU",
+       "note": "EN · IBM Technology · 8:29"
+      },
+      {
+       "title": "The Complete Guide to Hybrid Search in RAG (BM25 + Embeddings)",
+       "url": "https://www.youtube.com/watch?v=XvKiTfd6Xvo",
+       "note": "EN · Dave Ebbelaar · 59:18"
+      },
+      {
+       "title": "Advanced RAG 03 - Hybrid Search BM25 & Ensembles",
+       "url": "https://www.youtube.com/watch?v=lYxGYXjfrNI",
+       "note": "EN · Sam Witteveen · 6:47"
+      },
+      {
+       "title": "Hybrid Search — Qdrant",
+       "url": "https://qdrant.tech/articles/hybrid-search/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Reranking & Metadata Filtering",
+     "description": "Urutkan ulang hasil supaya yang paling relevan di atas.",
+     "sessions": 1,
+     "checklist": [
+      "bi-encoder vs cross-encoder",
+      "reranker",
+      "filter metadata"
+     ],
+     "resources": [
+      {
+       "title": "RAG Reranking Explained: Bi-Encoder vs Cross-Encoder",
+       "url": "https://www.youtube.com/watch?v=tA85v3aGBIU",
+       "note": "EN · Abid Saudagar · 12:02"
+      },
+      {
+       "title": "Do Reranking Models Actually Improve RAG?",
+       "url": "https://www.youtube.com/watch?v=7ZU85v4Kt-Y",
+       "note": "EN · Adam Lucek · 32:05"
+      },
+      {
+       "title": "Rerankers and Two-Stage Retrieval — Pinecone",
+       "url": "https://www.pinecone.io/learn/series/rag/rerankers/",
+       "note": ""
+      },
+      {
+       "title": "Sentence Transformers (cross-encoder gratis)",
+       "url": "https://sbert.net/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Advanced RAG & Graph RAG",
+     "description": "Query rewriting, multi-hop, knowledge graph.",
+     "sessions": 2,
+     "checklist": [
+      "query rewriting / HyDE",
+      "agentic RAG",
+      "Graph RAG"
+     ],
+     "resources": [
+      {
+       "title": "Advanced RAG techniques for developers",
+       "url": "https://www.youtube.com/watch?v=sGvXO7CVwc0",
+       "note": "EN · Google Cloud Tech · 8:17"
+      },
+      {
+       "title": "RAG Fundamentals and Advanced Techniques – Full Course",
+       "url": "https://www.youtube.com/watch?v=ea2W8IogX80",
+       "note": "EN · freeCodeCamp.org · 1:36:49"
+      },
+      {
+       "title": "GraphRAG vs. Traditional RAG: Higher Accuracy & Insight",
+       "url": "https://www.youtube.com/watch?v=Aw7iQjKAX2k",
+       "note": "EN · IBM Technology · 4:17"
+      },
+      {
+       "title": "GraphRAG: The Marriage of Knowledge Graphs and RAG",
+       "url": "https://www.youtube.com/watch?v=knDDGYHnnSI",
+       "note": "EN · AI Engineer · 19:15"
+      },
+      {
+       "title": "GraphRAG — Microsoft",
+       "url": "https://microsoft.github.io/graphrag/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Evaluasi RAG",
+     "description": "Faithfulness, relevance, recall — ukur, jangan menebak.",
+     "sessions": 1,
+     "checklist": [
+      "context precision & recall",
+      "faithfulness",
+      "RAGAS"
+     ],
+     "resources": [
+      {
+       "title": "RAG Evaluation: Precision, Recall, Faithfulness, RAGAS",
+       "url": "https://www.youtube.com/watch?v=7_LTU0LA374",
+       "note": "EN · Logical Lenses · 12:19"
+      },
+      {
+       "title": "RAGAS: How to Evaluate a RAG Application Like a Pro",
+       "url": "https://www.youtube.com/watch?v=5fp6e5nhJRk",
+       "note": "EN · Mervin Praison · 8:38"
+      },
+      {
+       "title": "Ragas docs",
+       "url": "https://docs.ragas.io/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "project",
+     "title": "Hybrid Search RAG over Internal Docs",
+     "description": "Chatbot tanya-jawab dokumen dengan sitasi. Ide: pakai dokumen SOP/aturan BloodLink sebagai korpus.\n\nStack (asli): Python · LangChain · Claude API · Pinecone · rank_bm25 · Cohere Rerank · FastAPI\nVersi gratis: Ganti Pinecone → pgvector/Qdrant lokal, Cohere Rerank → cross-encoder Sentence Transformers, Claude API → Ollama (atau free tier API).",
+     "sessions": 5,
+     "checklist": [
+      "Chunk & embed dokumen, simpan vektor di vector DB",
+      "Bangun index keyword BM25 di korpus yang sama",
+      "Jalankan kedua retriever, gabungkan hasil dengan reciprocal rank fusion",
+      "Rerank hasil gabungan, ambil top-k",
+      "Hasilkan jawaban dengan sitasi inline, verifikasi tiap klaim punya sumber"
+     ],
+     "resources": [
+      {
+       "title": "The Complete Guide to Hybrid Search in RAG",
+       "url": "https://www.youtube.com/watch?v=XvKiTfd6Xvo",
+       "note": "EN · Dave Ebbelaar · 59:18"
+      },
+      {
+       "title": "Hybrid Search RAG with Langchain and Pinecone",
+       "url": "https://www.youtube.com/watch?v=CK0ExcCWDP4",
+       "note": "EN · Krish Naik · 42:35"
+      },
+      {
+       "title": "Learn RAG From Scratch – Python AI Tutorial",
+       "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+       "note": "EN · freeCodeCamp.org · 2:33:11"
+      },
+      {
+       "title": "Hybrid Search — Qdrant",
+       "url": "https://qdrant.tech/articles/hybrid-search/",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "AI Agents",
+   "subtitle": "Agent tidak cuma menjawab — ia bertindak sampai tugas selesai",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "Arsitektur Agent & Agent Loop",
+     "description": "Workflow vs agent, loop think → act → observe.",
+     "sessions": 2,
+     "checklist": [
+      "workflow vs agent",
+      "agent loop",
+      "tools & state",
+      "bangun agent dari nol"
+     ],
+     "resources": [
+      {
+       "title": "AI Agents, Clearly Explained",
+       "url": "https://www.youtube.com/watch?v=FwOTs4UxQS4",
+       "note": "EN · Jeff Su · 10:09"
+      },
+      {
+       "title": "Build an AI Agent From Scratch in Python",
+       "url": "https://www.youtube.com/watch?v=bTMPwUgLZf0",
+       "note": "EN · Tech With Tim · 34:20"
+      },
+      {
+       "title": "Building AI Agents in Pure Python - Beginner Course",
+       "url": "https://www.youtube.com/watch?v=c9AnqCeyxbI",
+       "note": "EN · Tech With Tim · 37:25"
+      },
+      {
+       "title": "Building effective AI agents — Anthropic",
+       "url": "https://www.anthropic.com/engineering/building-effective-agents",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Planning & Reasoning (ReAct)",
+     "description": "Agent merencanakan langkah sebelum bertindak.",
+     "sessions": 1,
+     "checklist": [
+      "ReAct",
+      "plan-and-execute",
+      "reflection"
+     ],
+     "resources": [
+      {
+       "title": "ReAct AI Agents, clearly explained!",
+       "url": "https://www.youtube.com/watch?v=vFdIrZyKEwQ",
+       "note": "EN · Akshay Pachaar · 5:45"
+      },
+      {
+       "title": "Understanding ReACT with LangChain",
+       "url": "https://www.youtube.com/watch?v=Eug2clsLtFs",
+       "note": "EN · Sam Witteveen · 21:10"
+      },
+      {
+       "title": "ReAct Prompting — Prompt Engineering Guide",
+       "url": "https://www.promptingguide.ai/techniques/react",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Memory & State",
+     "description": "Short-term, long-term, dan checkpoint.",
+     "sessions": 1,
+     "checklist": [
+      "short-term vs long-term memory",
+      "checkpointing state",
+      "memory di database"
+     ],
+     "resources": [
+      {
+       "title": "The Four Types of Memory Every AI Agent Needs",
+       "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo",
+       "note": "EN · IBM Technology · 10:41"
+      },
+      {
+       "title": "Memory in AI agents",
+       "url": "https://www.youtube.com/watch?v=UF230UuclZM",
+       "note": "EN · Google Cloud Tech · 4:34"
+      },
+      {
+       "title": "Agent Memory EXPLAINED - Complete Architecture",
+       "url": "https://www.youtube.com/watch?v=aYfZN8t6AQs",
+       "note": "EN · Hugging Face · 28:34"
+      },
+      {
+       "title": "Memory overview — LangGraph docs",
+       "url": "https://docs.langchain.com/oss/python/langgraph/memory",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "MCP (Model Context Protocol)",
+     "description": "Standar menghubungkan agent ke tool & data.",
+     "sessions": 1,
+     "checklist": [
+      "konsep host, client, server",
+      "bikin MCP server Python",
+      "pakai MCP server di Claude/IDE"
+     ],
+     "resources": [
+      {
+       "title": "What is MCP? Integrate AI Agents with Databases & APIs",
+       "url": "https://www.youtube.com/watch?v=eur8dUO9mvE",
+       "note": "EN · IBM Technology · 3:46"
+      },
+      {
+       "title": "Claude's Model Context Protocol is here... Let's test it",
+       "url": "https://www.youtube.com/watch?v=HyzlYwjoXOQ",
+       "note": "EN · Fireship · 8:08"
+      },
+      {
+       "title": "Build Anything With a CUSTOM MCP Server - Python Tutorial",
+       "url": "https://www.youtube.com/watch?v=-8k9lGpGQ6g",
+       "note": "EN · Tech With Tim · 26:01"
+      },
+      {
+       "title": "Vibe Coder Wajib Tahu MCP (Model Context Protocol)",
+       "url": "https://www.youtube.com/watch?v=xNFeC4bJ4FY",
+       "note": "ID · Programmer Zaman Now · 18:11"
+      },
+      {
+       "title": "Intro to MCP Servers – Model Context Protocol with Python",
+       "url": "https://www.youtube.com/watch?v=DosHnyq78xY",
+       "note": "EN · freeCodeCamp.org · 1:12:43"
+      },
+      {
+       "title": "What is the Model Context Protocol? — MCP docs",
+       "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Framework Agent (LangGraph, Agents SDK)",
+     "description": "Setelah paham dari nol, baru pakai framework.",
+     "sessions": 2,
+     "checklist": [
+      "LangChain vs LangGraph",
+      "graph, node, edge, state",
+      "OpenAI Agents SDK"
+     ],
+     "resources": [
+      {
+       "title": "LangChain vs LangGraph: A Tale of Two Frameworks",
+       "url": "https://www.youtube.com/watch?v=qAF1NjEVHhY",
+       "note": "EN · IBM Technology · 9:55"
+      },
+      {
+       "title": "LangGraph Tutorial - How to Build Advanced AI Agent Systems",
+       "url": "https://www.youtube.com/watch?v=1w5cCXlh7JQ",
+       "note": "EN · Tech With Tim · 46:49"
+      },
+      {
+       "title": "LangGraph Complete Course for Beginners",
+       "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+       "note": "EN · freeCodeCamp.org · 3:09:52"
+      },
+      {
+       "title": "OpenAI Agents SDK Crash Course",
+       "url": "https://www.youtube.com/watch?v=D8ZcOC0lOZs",
+       "note": "EN · NeuralNine · 1:06:07"
+      },
+      {
+       "title": "LangGraph overview",
+       "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+       "note": ""
+      },
+      {
+       "title": "OpenAI Agents SDK",
+       "url": "https://openai.github.io/openai-agents-python/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Human-in-the-Loop",
+     "description": "Minta persetujuan manusia sebelum aksi berisiko.",
+     "sessions": 1,
+     "checklist": [
+      "interrupt & resume",
+      "approval untuk aksi berisiko",
+      "edit state oleh manusia"
+     ],
+     "resources": [
+      {
+       "title": "LangGraph Agents - Human-In-The-Loop - User Feedback",
+       "url": "https://www.youtube.com/watch?v=YmAaKKlDy7k",
+       "note": "EN · LangChain · 5:57"
+      },
+      {
+       "title": "How to Build Human-in-the-Loop for AI Agents",
+       "url": "https://www.youtube.com/watch?v=7GOxUgVTz3s",
+       "note": "EN · Dave Ebbelaar · 24:48"
+      },
+      {
+       "title": "Interrupts — LangGraph docs",
+       "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Multi-Agent Systems",
+     "description": "Orkestrasi, delegasi, agent paralel.",
+     "sessions": 1,
+     "checklist": [
+      "orchestrator–worker",
+      "sequential vs parallel",
+      "komunikasi antar agent"
+     ],
+     "resources": [
+      {
+       "title": "Multi Agent Systems Explained",
+       "url": "https://www.youtube.com/watch?v=sWH0T4Zez6I",
+       "note": "EN · IBM Technology · 7:57"
+      },
+      {
+       "title": "Multi-agent Systems Explained in 17 Minutes",
+       "url": "https://www.youtube.com/watch?v=Mi5wOpAgixw",
+       "note": "EN · Shaw Talebi · 17:40"
+      },
+      {
+       "title": "Conceptual Guide: Multi Agent Architectures",
+       "url": "https://www.youtube.com/watch?v=4nZl32FwU-o",
+       "note": "EN · LangChain · 8:58"
+      },
+      {
+       "title": "How we built our multi-agent research system — Anthropic",
+       "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Evaluasi & Keamanan Agent",
+     "description": "Prompt injection, guardrails, mengukur agent.",
+     "sessions": 1,
+     "checklist": [
+      "prompt injection",
+      "guardrails untuk tool",
+      "evaluasi trajectory agent",
+      "error handling"
+     ],
+     "resources": [
+      {
+       "title": "What Is a Prompt Injection Attack?",
+       "url": "https://www.youtube.com/watch?v=jrHRe9lSqqA",
+       "note": "EN · IBM Technology · 10:57"
+      },
+      {
+       "title": "How to evaluate agents in practice",
+       "url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA",
+       "note": "EN · Google Cloud Tech · 10:54"
+      },
+      {
+       "title": "Advanced Guardrails for AI Agents",
+       "url": "https://www.youtube.com/watch?v=rMUycP_cp9g",
+       "note": "EN · James Briggs · 22:11"
+      },
+      {
+       "title": "OWASP Top 10 for LLM Applications",
+       "url": "https://genai.owasp.org/llm-top-10/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "project",
+     "title": "Agent Orchestration System",
+     "description": "Agent dengan plan–act–reflect, tool bertipe, memory, dan checkpoint persetujuan manusia.\n\nStack (asli): Python · LangGraph · Claude API · Redis · Postgres · FastAPI · Celery\nVersi gratis: Claude API → Ollama dengan model yang mendukung tool calling; Redis, Postgres, Celery semua gratis lewat Docker.",
+     "sessions": 5,
+     "checklist": [
+      "Definisikan graph agent dengan node plan, act, reflect",
+      "Daftarkan setiap tool dengan schema input bertipe",
+      "Simpan memory lewat Redis di setiap langkah",
+      "Tambahkan checkpoint human-in-the-loop untuk aksi berisiko",
+      "Log setiap langkah supaya bisa di-replay & debug saat gagal"
+     ],
+     "resources": [
+      {
+       "title": "Building Effective Agents with LangGraph",
+       "url": "https://www.youtube.com/watch?v=aHCDrAbH_go",
+       "note": "EN · LangChain · 31:50"
+      },
+      {
+       "title": "AI Agent That Never Forget: Redis + LangGraph",
+       "url": "https://www.youtube.com/watch?v=xsPf8MkdMx8",
+       "note": "EN · MG · 10:11"
+      },
+      {
+       "title": "Hierarchical multi-agent systems with LangGraph",
+       "url": "https://www.youtube.com/watch?v=B_0TNuYi56w",
+       "note": "EN · LangChain · 11:55"
+      },
+      {
+       "title": "LangGraph overview",
+       "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "project",
+     "title": "Text-to-SQL with Guardrails",
+     "description": "Tanya database pakai bahasa biasa, aman dari query destruktif. Cocok dengan latar backend-mu.\n\nStack (asli): Python · Claude API · SQLAlchemy · Postgres · sqlglot · Pydantic · FastAPI\nVersi gratis: Claude API → Ollama (model coder) atau free tier API; sisanya open-source.",
+     "sessions": 5,
+     "checklist": [
+      "Kirim schema database + pertanyaan user ke model",
+      "Parse SQL hasil model dengan sqlglot, blokir semua yang destruktif",
+      "Jalankan read-only ke replica sandbox lebih dulu",
+      "Lampirkan confidence score, minta konfirmasi untuk yang confidence-nya rendah",
+      "Kembalikan hasil beserta SQL-nya supaya user bisa mengaudit"
+     ],
+     "resources": [
+      {
+       "title": "Build a Text-to-SQL Agent for Smarter Database Queries",
+       "url": "https://www.youtube.com/watch?v=U2TP0pTsSlw",
+       "note": "EN · IBM Technology · 26:18"
+      },
+      {
+       "title": "AI & Text to SQL: How LLMs & Schema Power Data Analytics",
+       "url": "https://www.youtube.com/watch?v=S5ezVVJhQmE",
+       "note": "EN · IBM Technology · 9:00"
+      },
+      {
+       "title": "End To End Text To SQL LLM App",
+       "url": "https://www.youtube.com/watch?v=wFdFLWc-W4k",
+       "note": "EN · Krish Naik · 30:03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Production AI Engineering",
+   "subtitle": "Demo itu gampang — produk yang andal adalah pekerjaan sebenarnya",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "Arsitektur Sistem AI",
+     "description": "Gateway, cache, guardrail, observability dalam satu gambar.",
+     "sessions": 2,
+     "checklist": [
+      "komponen platform GenAI",
+      "model gateway & routing",
+      "system design untuk LLM app"
+     ],
+     "resources": [
+      {
+       "title": "AI System Design Tutorial",
+       "url": "https://www.youtube.com/watch?v=S6jy0T85DFs",
+       "note": "EN · codebasics · 43:12"
+      },
+      {
+       "title": "Give Me 44 Minutes, I'll Make System Design Click Forever",
+       "url": "https://www.youtube.com/watch?v=AhPWujejHCs",
+       "note": "EN · Zachary Huang · 43:43"
+      },
+      {
+       "title": "8 Most Important System Design Concepts You Should Know",
+       "url": "https://www.youtube.com/watch?v=BTjxUS_PylA",
+       "note": "EN · ByteByteGo · 6:05"
+      },
+      {
+       "title": "Building A Generative AI Platform — Chip Huyen",
+       "url": "https://huyenchip.com/2024/07/25/genai-platform.html",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Docker & Cloud Deploy",
+     "description": "Bawa FastAPI + model ke server.",
+     "sessions": 1,
+     "checklist": [
+      "Dockerize FastAPI",
+      "deploy ke VPS/EC2",
+      "env & secret"
+     ],
+     "resources": [
+      {
+       "title": "Python FastAPI Tutorial (Part 19): Deploy with Docker",
+       "url": "https://www.youtube.com/watch?v=eqjngvKfabg",
+       "note": "EN · Corey Schafer · 1:19:14"
+      },
+      {
+       "title": "How to Deploy ML Solutions with FastAPI, Docker, & AWS",
+       "url": "https://www.youtube.com/watch?v=pJ_nCklQ65w",
+       "note": "EN · Shaw Talebi · 28:48"
+      },
+      {
+       "title": "How to Deploy FastAPI on AWS EC2",
+       "url": "https://www.youtube.com/watch?v=SgSnz7kW-Ko",
+       "note": "EN · pixegami · 13:48"
+      },
+      {
+       "title": "FastAPI in Containers - Docker",
+       "url": "https://fastapi.tiangolo.com/deployment/docker/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Kubernetes",
+     "description": "Orkestrasi container di skala besar.",
+     "sessions": 2,
+     "checklist": [
+      "pod, deployment, service",
+      "config & secret",
+      "scaling"
+     ],
+     "resources": [
+      {
+       "title": "Kubernetes Explained in 6 Minutes | k8s Architecture",
+       "url": "https://www.youtube.com/watch?v=TlHvYWVUZyc",
+       "note": "EN · ByteByteGo · 6:28"
+      },
+      {
+       "title": "Kubernetes Crash Course for Absolute Beginners",
+       "url": "https://www.youtube.com/watch?v=s_o8dwzRlu4",
+       "note": "EN · TechWorld with Nana · 1:12:04"
+      },
+      {
+       "title": "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]",
+       "url": "https://www.youtube.com/watch?v=X48VuDVv0do",
+       "note": "EN · TechWorld with Nana · 3:36:55"
+      },
+      {
+       "title": "Learn Kubernetes Basics",
+       "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Redis & Kafka",
+     "description": "Cache, rate limit, dan event streaming.",
+     "sessions": 2,
+     "checklist": [
+      "Redis: cache, TTL, pub/sub",
+      "rate limiting",
+      "Kafka: topic, producer, consumer"
+     ],
+     "resources": [
+      {
+       "title": "Redis in 100 Seconds",
+       "url": "https://www.youtube.com/watch?v=G1rOthIU-uo",
+       "note": "EN · Fireship · 2:26"
+      },
+      {
+       "title": "Redis Crash Course - the What, Why and How to use Redis",
+       "url": "https://www.youtube.com/watch?v=OqCK95AS-YE",
+       "note": "EN · TechWorld with Nana · 23:37"
+      },
+      {
+       "title": "Tutorial Redis Dasar (Bahasa Indonesia)",
+       "url": "https://www.youtube.com/watch?v=5N0fD0GMm2g",
+       "note": "ID · Programmer Zaman Now · 1:49:42"
+      },
+      {
+       "title": "Kafka in 100 Seconds",
+       "url": "https://www.youtube.com/watch?v=uvb00oaa3k8",
+       "note": "EN · Fireship · 2:35"
+      },
+      {
+       "title": "Kafka Tutorial for Beginners | Everything you need to get started",
+       "url": "https://www.youtube.com/watch?v=QkdkLdMBuL0",
+       "note": "EN · TechWorld with Nana · 18:33"
+      },
+      {
+       "title": "Develop with Redis — Redis docs",
+       "url": "https://redis.io/docs/latest/develop/",
+       "note": ""
+      },
+      {
+       "title": "Quickstart — Apache Kafka",
+       "url": "https://kafka.apache.org/quickstart",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Observability & Tracing",
+     "description": "Lihat apa yang terjadi di setiap panggilan LLM.",
+     "sessions": 1,
+     "checklist": [
+      "tracing & span",
+      "log prompt/response",
+      "Langfuse (open-source)"
+     ],
+     "resources": [
+      {
+       "title": "Get Started with Langfuse - Open-Source LLM Monitoring",
+       "url": "https://www.youtube.com/watch?v=epnPfe5am3I",
+       "note": "EN · Dave Ebbelaar · 11:49"
+      },
+      {
+       "title": "Langfuse 10 Minute Walkthrough – Observability, Evals",
+       "url": "https://www.youtube.com/watch?v=2E8iTvGo9Hs",
+       "note": "EN · Langfuse · 10:10"
+      },
+      {
+       "title": "Langfuse docs",
+       "url": "https://langfuse.com/docs",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Evals",
+     "description": "Unit test untuk output LLM.",
+     "sessions": 1,
+     "checklist": [
+      "dataset eval",
+      "metrik & LLM-as-a-judge",
+      "regression test sebelum rilis"
+     ],
+     "resources": [
+      {
+       "title": "AI Eval Concepts Explained in 15 Minutes",
+       "url": "https://www.youtube.com/watch?v=3rlYBCDK0K4",
+       "note": "EN · Hamel Husain · 14:24"
+      },
+      {
+       "title": "How to Systematically Setup LLM Evals",
+       "url": "https://www.youtube.com/watch?v=a3SMraZWNNs",
+       "note": "EN · Dave Ebbelaar · 55:02"
+      },
+      {
+       "title": "LLM as a Judge: Scaling AI Evaluation Strategies",
+       "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y",
+       "note": "EN · IBM Technology · 6:09"
+      },
+      {
+       "title": "Your AI Product Needs Evals — Hamel Husain",
+       "url": "https://hamel.dev/blog/posts/evals/",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Guardrails & Security",
+     "description": "OWASP LLM Top 10, filter input/output.",
+     "sessions": 1,
+     "checklist": [
+      "OWASP Top 10 LLM",
+      "input & output guardrail",
+      "PII & data leakage"
+     ],
+     "resources": [
+      {
+       "title": "Explained: The OWASP Top 10 for Large Language Model Applications",
+       "url": "https://www.youtube.com/watch?v=cYuesqIKf9A",
+       "note": "EN · IBM Technology · 14:22"
+      },
+      {
+       "title": "How to implement LLM guardrails for RAG applications",
+       "url": "https://www.youtube.com/watch?v=l5K4r_TJz_8",
+       "note": "EN · IBM Developer · 7:15"
+      },
+      {
+       "title": "Learn to Build Production-Ready LLM Guardrails From Scratch",
+       "url": "https://www.youtube.com/watch?v=zBV-xAWNEKk",
+       "note": "EN · Pavan Belagatti · 11:55"
+      },
+      {
+       "title": "OWASP Top 10 for LLM Applications",
+       "url": "https://genai.owasp.org/llm-top-10/",
+       "note": ""
+      },
+      {
+       "title": "NeMo Guardrails — GitHub",
+       "url": "https://github.com/NVIDIA/NeMo-Guardrails",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Caching, Biaya, Routing & Latensi",
+     "description": "Bikin murah dan cepat.",
+     "sessions": 1,
+     "checklist": [
+      "prompt caching",
+      "semantic caching",
+      "cost tracking per request",
+      "model routing",
+      "latency tuning"
+     ],
+     "resources": [
+      {
+       "title": "What is Prompt Caching? Optimize LLM Latency",
+       "url": "https://www.youtube.com/watch?v=u57EnkQaUTY",
+       "note": "EN · IBM Technology · 9:06"
+      },
+      {
+       "title": "What is a semantic cache?",
+       "url": "https://www.youtube.com/watch?v=AtVTT_s8AGc",
+       "note": "EN · Redis · 2:41"
+      },
+      {
+       "title": "Speed Up AI Workflows with Semantic Caching (Python + Redis)",
+       "url": "https://www.youtube.com/watch?v=f5p-Ey9n7tY",
+       "note": "EN · NeuralNine · 25:47"
+      },
+      {
+       "title": "Most devs don't understand how LLM tokens work",
+       "url": "https://www.youtube.com/watch?v=nKSk_TiR8YA",
+       "note": "EN · Matt Pocock · 10:58"
+      },
+      {
+       "title": "Prompt caching — Claude Docs",
+       "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+       "note": ""
+      },
+      {
+       "title": "GPTCache — GitHub",
+       "url": "https://github.com/zilliztech/GPTCache",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "project",
+     "title": "Semantic Caching Layer",
+     "description": "Lapisan cache di depan LLM: prompt yang mirip tidak perlu memanggil model lagi.\n\nStack (asli): Python · FastAPI · Redis · OpenAI embeddings · FAISS · Claude API\nVersi gratis: OpenAI embeddings → Sentence Transformers lokal; Claude API → Ollama. Redis & FAISS gratis.",
+     "sessions": 5,
+     "checklist": [
+      "Embed setiap prompt masuk sebelum sampai ke model",
+      "Cari di cache prompt lama yang mirip secara semantik",
+      "Di atas threshold kemiripan, kembalikan respons dari cache",
+      "Kalau miss, panggil model lalu simpan embedding + respons",
+      "Pantau hit rate & biaya yang dihemat di dashboard sederhana"
+     ],
+     "resources": [
+      {
+       "title": "Speed Up AI Workflows with Semantic Caching (Python + Redis)",
+       "url": "https://www.youtube.com/watch?v=f5p-Ey9n7tY",
+       "note": "EN · NeuralNine · 25:47"
+      },
+      {
+       "title": "Optimize RAG Resource Use With Semantic Cache",
+       "url": "https://www.youtube.com/watch?v=H53L_yHs9jE",
+       "note": "EN · Qdrant Vector Search · 8:43"
+      },
+      {
+       "title": "What is a semantic cache?",
+       "url": "https://www.youtube.com/watch?v=AtVTT_s8AGc",
+       "note": "EN · Redis · 2:41"
+      },
+      {
+       "title": "GPTCache — GitHub",
+       "url": "https://github.com/zilliztech/GPTCache",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "type": "project",
+     "title": "Automated Eval Dataset Generator",
+     "description": "Bangun dataset eval dari log nyata, lalu cegah regresi sebelum model baru dirilis.\n\nStack (asli): Python · Claude API · Pandas · Pydantic · DuckDB · Streamlit\nVersi gratis: Claude API → Ollama sebagai generator & judge; sisanya open-source.",
+     "sessions": 5,
+     "checklist": [
+      "Ambil prompt & respons nyata dari log (bisa dari proyek RAG/agent-mu)",
+      "Cluster supaya muncul kasus yang benar-benar penting",
+      "Draft expected output dengan LLM, lalu review manual",
+      "Skor otomatis setiap versi model terhadap dataset itu",
+      "Tandai regresi sebelum sampai ke user"
+     ],
+     "resources": [
+      {
+       "title": "LLM evaluation datasets: test cases and synthetic data",
+       "url": "https://www.youtube.com/watch?v=Do6KAkutKbc",
+       "note": "EN · Evidently AI · 6:06"
+      },
+      {
+       "title": "How to Systematically Setup LLM Evals",
+       "url": "https://www.youtube.com/watch?v=a3SMraZWNNs",
+       "note": "EN · Dave Ebbelaar · 55:02"
+      },
+      {
+       "title": "LLM as a Judge: Scaling AI Evaluation Strategies",
+       "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y",
+       "note": "EN · IBM Technology · 6:09"
+      },
+      {
+       "title": "Your AI Product Needs Evals — Hamel Husain",
+       "url": "https://hamel.dev/blog/posts/evals/",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

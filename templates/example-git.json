@@ -1,0 +1,68 @@
+{
+ "title": "Example: Git fundamentals",
+ "language": "EN",
+ "description": "A tiny example that shows the roadmap format. Duplicate it or export it to see the JSON shape.",
+ "referenceUrl": "https://roadmap.sh/git-github",
+ "sections": [
+  {
+   "title": "Basics",
+   "subtitle": "Everyday commands",
+   "nodes": [
+    {
+     "type": "topic",
+     "title": "Commits & branches",
+     "description": "Record changes and work on features in isolation.",
+     "sessions": 1,
+     "checklist": [
+      "git init, add, commit",
+      "branch & switch",
+      "merge & resolve a conflict"
+     ],
+     "resources": [
+      {
+       "title": "Git Tutorial for Beginners: Learn Git in 1 Hour",
+       "url": "https://www.youtube.com/watch?v=8JJ101D3knE",
+       "note": "Programming with Mosh · 1:09:13"
+      },
+      {
+       "title": "Pro Git book",
+       "url": "https://git-scm.com/book/en/v2",
+       "note": "free"
+      }
+     ]
+    },
+    {
+     "type": "topic",
+     "title": "Collaborating on GitHub",
+     "description": "Remotes, pull requests and code review.",
+     "sessions": 1,
+     "checklist": [
+      "push & pull",
+      "open a pull request",
+      "review someone else's PR"
+     ],
+     "resources": [
+      {
+       "title": "Git & GitHub Crash Course for Beginners",
+       "url": "https://www.youtube.com/watch?v=mAFoROnOfHs",
+       "note": "freeCodeCamp.org · 1:21:20"
+      }
+     ]
+    },
+    {
+     "type": "project",
+     "title": "Contribute a fix to an open-source repo",
+     "description": "Find a good-first-issue, fork, fix, open a PR.",
+     "sessions": 2,
+     "checklist": [
+      "find a good-first-issue",
+      "fork & branch",
+      "open the PR",
+      "address review comments"
+     ],
+     "resources": []
+    }
+   ]
+  }
+ ]
+}
