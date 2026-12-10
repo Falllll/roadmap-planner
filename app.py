@@ -6,6 +6,9 @@ in an Edge/Chrome "app" window (or the default browser as a fallback).
     python app.py              # start and open the window
     python app.py --no-window  # server only (prints the URL)
     python app.py --port 8765  # fixed port
+
+Installed builds (PyInstaller) keep user data in the OS app-data folder,
+e.g. %LOCALAPPDATA%\\RoadmapPlanner on Windows.
 """
 from __future__ import annotations
 
@@ -16,6 +19,7 @@ import os
 import secrets
 import shutil
 import subprocess
+import sys
 import threading
 import time
 import webbrowser
@@ -24,10 +28,32 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
-BASE_DIR = Path(__file__).resolve().parent
-WEB_DIR = BASE_DIR / "web"
-TEMPLATE_DIR = BASE_DIR / "templates"
-DATA_DIR = Path(os.environ.get("ROADMAP_PLANNER_DATA", BASE_DIR / "data"))
+__version__ = "1.0.0"
+
+FROZEN = getattr(sys, "frozen", False)  # True inside the PyInstaller build
+SOURCE_DIR = Path(__file__).resolve().parent
+RESOURCE_DIR = Path(getattr(sys, "_MEIPASS", SOURCE_DIR))  # bundled web/ and templates/ live here
+WEB_DIR = RESOURCE_DIR / "web"
+TEMPLATE_DIR = RESOURCE_DIR / "templates"
+
+
+def default_data_dir() -> Path:
+    """Where user data lives: ./data when run from source, the OS app-data folder when installed."""
+    override = os.environ.get("ROADMAP_PLANNER_DATA")
+    if override:
+        return Path(override)
+    if not FROZEN:
+        return SOURCE_DIR / "data"
+    if sys.platform == "win32":
+        base = Path(os.environ.get("LOCALAPPDATA") or Path.home() / "AppData" / "Local")
+    elif sys.platform == "darwin":
+        base = Path.home() / "Library" / "Application Support"
+    else:
+        base = Path(os.environ.get("XDG_DATA_HOME") or Path.home() / ".local" / "share")
+    return base / "RoadmapPlanner"
+
+
+DATA_DIR = default_data_dir()
 
 MAX_BODY_BYTES = 5 * 1024 * 1024
 HEARTBEAT_TIMEOUT_S = 75  # the UI pings every 20 s
@@ -217,6 +243,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Roadmap Planner")
     parser.add_argument("--port", type=int, default=0, help="port (default: random free port)")
     parser.add_argument("--no-window", action="store_true", help="do not open a window")
+    parser.add_argument("--version", action="version", version=f"Roadmap Planner {__version__}")
     args = parser.parse_args()
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -227,7 +254,8 @@ def main() -> None:
     url = f"http://127.0.0.1:{server.server_address[1]}/?t={token}"
     log.info("serving on %s", url.split("?")[0])
     if args.no_window:
-        print(f"Roadmap Planner running at {url}  (Ctrl+C to stop)", flush=True)
+        if sys.stdout:  # windowed builds have no console
+            print(f"Roadmap Planner running at {url}  (Ctrl+C to stop)", flush=True)
     else:
         proc = open_window(url)
         threading.Thread(target=shutdown_when_closed, args=(server, proc, app_state), daemon=True).start()

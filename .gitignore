@@ -7,3 +7,6 @@ __pycache__/
 Thumbs.db
 .vscode/
 node_modules/
+build/
+dist/
+*.spec

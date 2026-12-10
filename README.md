@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.png" width="72" alt=""></p>
+
 # Roadmap Planner
 
 A local-first desktop app for following a learning roadmap **and actually scheduling it**.
@@ -35,23 +37,30 @@ not *what*, and they keep nagging you with notifications. This app connects the 
 |---|---|---|
 | ![Topic panel](docs/topic-panel.png) | ![Schedule](docs/schedule.png) | ![Editor](docs/editor.png) |
 
-## Quick start
+## Download (Windows)
 
-Requirements: **Python 3.9+** and Edge or Chrome (any OS). No `pip install`, no build step.
+1. Open the [**Releases**](https://github.com/Falllll/roadmap-planner/releases/latest) page.
+2. Download **`RoadmapPlanner-Setup-x.y.z.exe`** and run it. No admin rights or Python needed.
+   - Prefer no installer? Download the `…-windows-portable.zip`, unzip it, and run `RoadmapPlanner.exe`.
+3. Start **Roadmap Planner** from the Start menu.
+
+The app is not code-signed, so Windows SmartScreen may warn on first run: click **More info → Run anyway**.
+Your data is stored in `%LOCALAPPDATA%\RoadmapPlanner\state.json` and is kept when you uninstall or update.
+The app window uses Microsoft Edge, which ships with Windows 10 and 11.
+
+## Run from source
+
+Requirements: **Python 3.9+** and Edge or Chrome (any OS). No `pip install` and no build step.
 
 ```bash
-git clone https://github.com/<your-user>/roadmap-planner.git
+git clone https://github.com/Falllll/roadmap-planner.git
 cd roadmap-planner
-python app.py            # opens the app window
+python app.py                            # opens the app window
+python app.py --no-window --port 8765    # server only, prints the URL
 ```
 
-On Windows you can also double-click `start.bat` (runs without a console window).
-
-```bash
-python app.py --no-window --port 8765   # server only, prints the URL to open
-```
-
-When the window is closed, the server stops on its own after ~1 minute.
+On Windows you can also double-click `start.bat`. When run from source, data goes to `./data/`.
+After the window is closed, the server stops on its own within about a minute.
 
 ## Roadmap JSON format
 
@@ -120,11 +129,24 @@ Design choices:
 ## Tests
 
 ```bash
-python -m unittest discover -s tests   # HTTP server: auth, persistence, traversal, templates
+python -m unittest discover -s tests   # HTTP server: auth, persistence, traversal, templates, data folder
 npm test                               # scheduler & model (node:test, no packages)
 ```
 
 CI runs both on every push (`.github/workflows/ci.yml`).
+
+## Releasing
+
+Pushing a version tag builds and publishes the Windows release automatically (`.github/workflows/release.yml`):
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+The pipeline runs the tests, bundles the app with **PyInstaller** (`packaging/build.py`), builds the installer with
+**Inno Setup** (`packaging/installer.iss`), and attaches the installer and a portable zip to a GitHub Release.
+Keep `__version__` in `app.py` in step with the tag.
 
 ## Templates
 

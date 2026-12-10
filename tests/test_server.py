@@ -7,6 +7,7 @@ import sys
 import tempfile
 import threading
 import unittest
+import unittest.mock
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -77,6 +78,21 @@ class ServerTest(unittest.TestCase):
             status, raw = self.request(f"/api/templates/{item['file']}")
             self.assertEqual(status, 200)
             self.assertIsInstance(json.loads(raw)["sections"], list)
+
+
+class DataDirTest(unittest.TestCase):
+    def test_env_override_wins(self):
+        with unittest.mock.patch.dict("os.environ", {"ROADMAP_PLANNER_DATA": "/tmp/rp-x"}):
+            self.assertEqual(app.default_data_dir(), Path("/tmp/rp-x"))
+
+    def test_source_run_uses_local_data_folder(self):
+        with unittest.mock.patch.dict("os.environ", {}, clear=True), unittest.mock.patch.object(app, "FROZEN", False):
+            self.assertEqual(app.default_data_dir(), app.SOURCE_DIR / "data")
+
+    def test_installed_build_uses_app_data_folder(self):
+        with unittest.mock.patch.dict("os.environ", {"LOCALAPPDATA": "C:/Users/x/AppData/Local"}, clear=True), \
+                unittest.mock.patch.object(app, "FROZEN", True), unittest.mock.patch.object(app.sys, "platform", "win32"):
+            self.assertEqual(app.default_data_dir(), Path("C:/Users/x/AppData/Local") / "RoadmapPlanner")
 
 
 if __name__ == "__main__":
