@@ -6,6 +6,15 @@ A local-first desktop app for following a learning roadmap **and actually schedu
 Build your own roadmap (sections → topics → checklist + video/article links), track progress,
 and let the planner lay it out day by day, without notifications, accounts or a cloud backend.
 
+<p align="center">
+  <a href="https://github.com/Falllll/roadmap-planner/releases/latest/download/RoadmapPlanner-Setup.exe"><b>⬇ Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Falllll/roadmap-planner/releases/latest/download/RoadmapPlanner-windows-portable.zip">Portable .zip</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Falllll/roadmap-planner/releases">All releases</a>
+</p>
+<p align="center"><sub>No Python needed: download, install, done. Windows 10/11.</sub></p>
+
 ![Roadmap view](docs/roadmap.png)
 
 ## Why
@@ -39,13 +48,12 @@ not *what*, and they keep nagging you with notifications. This app connects the 
 
 ## Download (Windows)
 
-1. Open the [**Releases**](https://github.com/Falllll/roadmap-planner/releases/latest) page.
-2. Download **`RoadmapPlanner-Setup-x.y.z.exe`** and run it. No admin rights or Python needed.
-   - Prefer no installer? Download the `…-windows-portable.zip`, unzip it, and run `RoadmapPlanner.exe`.
-3. Start **Roadmap Planner** from the Start menu.
+1. Download **[RoadmapPlanner-Setup.exe](https://github.com/Falllll/roadmap-planner/releases/latest/download/RoadmapPlanner-Setup.exe)** and run it. No admin rights or Python needed.
+   - Prefer no installer? Download the **[portable .zip](https://github.com/Falllll/roadmap-planner/releases/latest/download/RoadmapPlanner-windows-portable.zip)**, unzip it, and run `RoadmapPlanner.exe`.
+2. Start **Roadmap Planner** from the Start menu or the desktop shortcut.
 
 The app is not code-signed, so Windows SmartScreen may warn on first run: click **More info → Run anyway**.
-Your data is stored in `%LOCALAPPDATA%\RoadmapPlanner\state.json` and is kept when you uninstall or update.
+Your data is stored in `%LOCALAPPDATA%\RoadmapPlanner\state.json` and is kept when you uninstall or update. To update, download and run the installer again.
 The app window uses Microsoft Edge, which ships with Windows 10 and 11.
 
 ## Run from source

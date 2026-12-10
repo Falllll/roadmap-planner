@@ -1,4 +1,4 @@
-; Inno Setup script — builds RoadmapPlanner-Setup-<version>.exe from dist\RoadmapPlanner
+; Inno Setup script — builds dist\RoadmapPlanner-Setup.exe (fixed name so README links stay valid)
 ; Compile with:  set "APP_VERSION=1.0.0" && "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" packaging\installer.iss
 
 #define AppVersion GetEnv("APP_VERSION")
@@ -19,7 +19,7 @@ DisableProgramGroupPage=yes
 PrivilegesRequired=lowest
 PrivilegesRequiredOverridesAllowed=dialog
 OutputDir=..\dist
-OutputBaseFilename=RoadmapPlanner-Setup-{#AppVersion}
+OutputBaseFilename=RoadmapPlanner-Setup
 SetupIconFile=..\assets\icon.ico
 UninstallDisplayIcon={app}\RoadmapPlanner.exe
 Compression=lzma2
